@@ -1,13 +1,13 @@
 # Terminologia Anatomica
 
-Full interactive list to study.
+Full list to study without distractions.
 
 Work in progress.
+
+Credit:
 
 TA2 by FIPAT
 
 * * *
 
-_website by_
-
-_rodion chan_
+_website by rodion chan_
