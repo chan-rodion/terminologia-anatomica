@@ -16,7 +16,7 @@ font-family: "Century", Georgia, serif;
     counter-reset: anatomy-list 0;
 line-height: 1.25;
 padding: 0 1em;
-background-color: #e8e8e8;
+background-color: #eeeeee;
 color: #222222;
 }
 
@@ -68,9 +68,45 @@ margin-top: 1em;
     /* color: #66666666; */
 }
 
+a,
+a:visited,
+a:hover,
+a:active,
+a:focus {
+  color: #000000;
+  text-decoration: none; /* remove underline */
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h3 {
+  scroll-margin-top: 1em;
+}
+
+/*
+html {
+  scroll-behavior: smooth;
+} */
+
 ::selection {
 background-color: #00000011; /* rgba(224, 224, 224, 0.2); */
 }
+
+.block-with-line {
+  width: fit-content;
+  max-width: 90%;
+}
+
+.block-with-line hr {
+  width: 25em;
+  max-width: 90vw;
+  margin: 2em 0;
+  border: none;
+  border-top: 1px solid #77777777;
+}
+
 
 li i {
 color: #808080;
@@ -83,8 +119,49 @@ pointer-events: none;
 <body>
 
 <h1>Terminologia Anatomica</h1>
-<h2>Pars I</h2>
-<h3>Caput I. Anatomia generalis</h3>
+
+<h2>Index</h2>
+
+<nav>
+    <b>Pars I</b>
+    <ul>
+        <li><b><a href="#caput1">Caput I. Anatomia generalis</a></b></li>
+    </ul>
+    <b>Pars II. Systemata musculosceletalia</b>
+    <ul>
+        <li><b><a href="#caput2">Caput II. Ossa</a></b></li>
+        <li><b><a href="#caput3">Caput III. Juncturae</a></b></li>
+        <li><b><a href="#caput4">Caput IV. Musculi</a></b></li>
+    </ul>
+    <b>Pars III. Systemata visceralia</b>
+    <ul>
+        <li><b><a href="#caput5">Caput V. Systema digestorium</a></b></li>
+        <li><b><a href="#caput6">Caput VI. Systema respiratorium</a></b></li>
+        <li><b><a href="#caput7">Caput VII. Cavitas thoracis</a></b></li>
+        <li><b><a href="#caput8">Caput VIII. Systema urinarium</a></b></li>
+        <li><b><a href="#caput9">Caput IX. Systemata genitalia</a></b></li>
+        <li><b><a href="#caput10">Caput X. Cavitas abdominopelvica</a></b></li>
+    </ul>
+    <b>Pars IV. Systemata integrantia I</b>
+    <ul>
+        <li><b><a href="#caput11">Caput XI. Glandulae endocrinae</a></b></li>
+        <li><b><a href="#caput12">Caput XII. Systema cardiovasculare</a></b></li>
+        <li><b><a href="#caput13">Caput XIII. Systema lymphoideum</a></b></li>
+    </ul>
+    <b>Pars V. Systemata integrantia II</b>
+    <ul>
+        <li><b><a href="#caput14">Caput XIV. Systema nervosum</a></b></li>
+        <li><b><a href="#caput15">Caput XV. Organa sensuum</a></b></li>
+        <li><b><a href="#caput16">Caput XVI. Integumentum commune</a></b></li>
+    </ul>
+</nav>
+
+<div class="block-with-line">
+  <hr>
+  <h2>Pars I</h2>
+</div>
+
+<h3 id="caput1"><a href="#">Caput I. Anatomia generalis</a></h3>
 
 <ol start="1">
 <li class="ta-heading">Termini generales</li>
@@ -659,8 +736,12 @@ pointer-events: none;
 </li>
 </ol>
 
-<h2>Pars II. Systemata musculosceletalia</h2>
-<h3>Caput II. Ossa</h3>
+<div class="block-with-line">
+  <hr>
+  <h2>Pars II. Systemata musculosceletalia</h2>
+</div>
+
+<h3 id="caput2"><a href="#">Caput II. Ossa</a></h3>
 
 <ol start="351">
 <li class="ta-heading">Systemata musculoskeletalia</li>
@@ -2555,7 +2636,10 @@ pointer-events: none;
 <li class="ta-heading">Ossa sesamoidea pedis</li>
 </ol>
 
-<h3>Caput III: Juncturae</h3>
+<div class="block-with-line">
+  <hr>
+  <h3 id="caput3"><a href="#">Caput III: Juncturae</a></h3>
+</div>
 
 <ol start="1515">
 <li class="ta-heading">Juncturae</li>
@@ -3244,7 +3328,10 @@ pointer-events: none;
 <li>Ligamenta interphalangea plantaria</li>
 </ol>
 
-<h3>Caput IV: Systema musculare</h3>
+<div class="block-with-line">
+  <hr>
+  <h3 id="caput4"><a href="#">Caput IV: Systema musculare</a></h3>
+</div>
 
 <ol start="1974">
 <li class="ta-heading">Systema musculare</li>
@@ -4510,9 +4597,12 @@ pointer-events: none;
 </li>
 </ol>
 
-<h2>Pars III. Systemata visceralia</h2>
+<div class="block-with-line">
+  <hr>
+  <h2>Pars III. Systemata visceralia</h2>
+</div>
 
-<h3>Caput V. Systema digestorium</h3>
+<h3 id="caput5"><a href="#">Caput V. Systema digestorium</a></h3>
 
 <ol start="2772">
 <li class="ta-heading">Systematica visceralia</li>
@@ -5099,7 +5189,10 @@ pointer-events: none;
 <li>(Pancreas accessorium)</li>
 </ol>
 
-<h3>Caput VI. Systema respiratorium</h3>
+<div class="block-with-line">
+  <hr>
+  <h3 id="caput6"><a href="#">Caput VI. Systema respiratorium</a></h3>
+</div>
 
 <ol>
 <li class="ta-heading">Systema respiratorium</li>
@@ -5387,7 +5480,10 @@ pointer-events: none;
 </li>
 </ol>
 
-<h3>Caput VII: Cavitas thoracis</h3>
+<div class="block-with-line">
+  <hr>
+  <h3 id="caput7"><a href="#">Caput VII: Cavitas thoracis</a></h3>
+</div>
 
 <ol>
 <li class="ta-heading">Cavitas thoracis</li>
@@ -5459,7 +5555,10 @@ pointer-events: none;
 <li>Musculus pleurooesophageus</li>
 </ol>
 
-<h3>Caput VIII: Systema urinarium</h3>
+<div class="block-with-line">
+  <hr>
+  <h3 id="caput8"><a href="#">Caput VIII: Systema urinarium</a></h3>
+</div>
 
 <ol>
 <li class="ta-heading">Systema urinarium</li>
@@ -5659,7 +5758,10 @@ pointer-events: none;
 </li>
 </ol>
 
-<h3>Caput IX: Systemata genitalia</h3>
+<div class="block-with-line">
+  <hr>
+  <h3 id="caput9"><a href="#">Caput IX: Systemata genitalia</a></h3>
+</div>
 
 <ol>
 <li class="ta-heading">Systemata genitalia</li>
@@ -6020,7 +6122,10 @@ pointer-events: none;
 <li>Raphe perinei</li>
 </ol>
 
-<h3>Caput X: Cavitas abdominopelvica</h3>
+<div class="block-with-line">
+  <hr>
+  <h3 id="caput10"><a href="#">Caput X: Cavitas abdominopelvica</a></h3>
+</div>
 
 <ol>
 <li class="ta-heading">Cavitas abdominopelvica</li>
@@ -6236,8 +6341,12 @@ pointer-events: none;
 </li>
 </ol>
 
-<h2>Pars IV. Systemata integrantia I</h2>
-<h3>Caput XI: Glandulae endocrinae</h3>
+<div class="block-with-line">
+  <hr>
+  <h2>Pars IV. Systemata integrantia I</h2>
+</div>
+
+<h3 id="caput11"><a href="#">Caput XI: Glandulae endocrinae</a></h3>
 
 <ol>
 <li class="ta-heading">Systemata integrantia</li>
@@ -6298,7 +6407,10 @@ pointer-events: none;
 <li>(Glomus coccygeum)</li>
 </ol>
 
-<h3>Caput XII: Systema cardiovasculare</h3>
+<div class="block-with-line">
+  <hr>
+  <h3 id="caput12"><a href="#">Caput XII: Systema cardiovasculare</a></h3>
+</div>
 
 <ol>
 <li class="ta-heading">Systema cardiovasculare</li>
@@ -8466,7 +8578,10 @@ pointer-events: none;
 </li>
 </ol>
 
-<h3>Caput XIII: Systema lymphoideum</h3>
+<div class="block-with-line">
+  <hr>
+  <h3 id="caput13"><a href="#">Caput XIII: Systema lymphoideum</a></h3>
+</div>
 
 <ol>
 <li class="ta-heading">Systema lymphoideum</li>
@@ -8815,8 +8930,12 @@ pointer-events: none;
 <li>(Nodus fibularis)</li>
 </ol>
 
-<h2>Pars V. Systemata integrantia II</h2>
-<h3>Caput XIV: Systema nervosum</h3>
+<div class="block-with-line">
+  <hr>
+  <h2>Pars V. Systemata integrantia II</h2>
+</div>
+
+<h3 id="caput14"><a href="#">Caput XIV: Systema nervosum</a></h3>
 
 <ol>
 <li class="ta-heading">Systema nervosum</li>
@@ -9882,27 +10001,48 @@ pointer-events: none;
 <li>Pars coccygea medullae spinalis</li>
 
 <li class="ta-heading">Substantia grisea medullae spinalis</li>
-<li>Cornu posterius medullae spinalis</li>
-<li>Apex cornus posterioris</li>
-<li>Caput cornus posterioris</li>
-<li>Substantia gelatinosa</li>
-<li>Nucleus proprius</li>
-<li>Cervix cornus posterioris</li>
-<li>Basis cornus posterioris</li>
-<li>Processus reticularis spinalis</li>
-<li>Zona intermedia medullae spinalis</li>
-<li>Substantia intermedia centralis</li>
-<li>Nucleus thoracicus posterior</li>
-<li>Substantia intermedia lateralis</li>
-<li>Nucleus parasympathicus sacralis</li>
-<li>Cornu lateralis medullae spinalis</li>
-<li>Nucleus intermediolateralis</li>
-<li>Cornu anterius medullae spinalis</li>
-<li>Nuclei motorii mediales nervorum spinalium</li>
-<li>Nuclei motorii laterales nervorum spinalium</li>
-<li>Nucleus nervi accessorii</li>
-<li>Nucleus nervi phrenici</li>
-<li>Nucleus nervi pudendalis</li>
+<li>Cornu posterius medullae spinalis
+<ol class="t1">
+    <li>Apex cornus posterioris</li>
+    <li>Caput cornus posterioris
+    <ol class="t2">
+        <li>Substantia gelatinosa</li>
+        <li>Nucleus proprius</li>
+    </ol>
+    </li>
+    <li>Cervix cornus posterioris</li>
+    <li>Basis cornus posterioris</li>
+    <li>Processus reticularis spinalis</li>
+</ol>
+</li>
+<li>Zona intermedia medullae spinalis
+<ol class="t1">
+    <li>Substantia intermedia centralis
+    <ol class="t2">
+        <li>Nucleus thoracicus posterior</li>
+    </ol>
+    </li>
+    <li>Substantia intermedia lateralis
+    <ol class="t2">
+        <li>Nucleus parasympathicus sacralis</li>
+    </ol>
+    </li>
+    <li>Cornu lateralis medullae spinalis
+    <ol class="t2">
+        <li>Nucleus intermediolateralis</li>
+    </ol>
+    </li>
+</ol>
+</li>
+<li>Cornu anterius medullae spinalis
+<ol class="t1">
+    <li>Nuclei motorii mediales nervorum spinalium</li>
+    <li>Nuclei motorii laterales nervorum spinalium</li>
+    <li>Nucleus nervi accessorii</li>
+    <li>Nucleus nervi phrenici</li>
+    <li>Nucleus nervi pudendalis</li>
+</ol>
+</li>
 
 <li class="ta-heading">Substantia alba medullae spinalis</li>
 
@@ -9925,13 +10065,19 @@ pointer-events: none;
 <li>Tractus spinocerebellaris anterior</li>
 
 <li class="ta-heading">Fasciculus anterolateralis</li>
-<li>Tractus spinothalamici</li>
-<li>Tractus spinothalamicus anterior</li>
-<li>Tractus spinothalamicus posterior</li>
+<li>Tractus spinothalamici
+<ol class="t1">
+    <li>Tractus spinothalamicus anterior</li>
+    <li>Tractus spinothalamicus posterior</li>
+</ol>
+</li>
 <li>Tractus spinoreticularis</li>
-<li>Tractus spinomesencephalicus</li>
-<li>Tractus spinotectalis</li>
-<li>Fibrae spinoperiaquaeductales</li>
+<li>Tractus spinomesencephalicus
+<ol class="t1">
+    <li>Tractus spinotectalis</li>
+    <li>Fibrae spinoperiaquaeductales</li>
+</ol>
+</li>
 <li>Tractus spinoolivaris</li>
 
 <li class="ta-heading">Funiculus anterior</li>
@@ -9939,17 +10085,23 @@ pointer-events: none;
 <li>Tractus corticospinalis anterior</li>
 <li>Tractus vestibulospinalis lateralis</li>
 <li>Tractus vestibulospinalis anterior</li>
-<li>Fibrae reticulospinales funiculi anterioris</li>
-<li>Tractus reticulospinalis anterolateralis</li>
-<li>Tractus reticulospinalis anterior</li>
-<li>Tractus reticulospinalis medialis</li>
+<li>Fibrae reticulospinales funiculi anterioris
+<ol class="t1">
+    <li>Tractus reticulospinalis anterolateralis</li>
+    <li>Tractus reticulospinalis anterior</li>
+    <li>Tractus reticulospinalis medialis</li>
+</ol>
+</li>
 <li>Tractus tectospinalis</li>
 
 <li class="ta-heading">Structurae centrales medullae spinalis</li>
-<li>Area spinalis X</li>
-<li>Commissura grisea anterior</li>
-<li>Substantia gelatinosa centralis</li>
-<li>Commissura grisea posterior</li>
+<li>Area spinalis X
+<ol class="t1">
+    <li>Commissura grisea anterior</li>
+    <li>Substantia gelatinosa centralis</li>
+    <li>Commissura grisea posterior</li>
+</ol>
+</li>
 <li>Commissura alba anterior</li>
 <li>Commissura alba posterior</li>
 <li>Canalis centralis</li>
@@ -9959,56 +10111,92 @@ pointer-events: none;
 
 <li class="ta-heading">Nervi</li>
 <li>Nervus motorius</li>
-<li>Nervus sensorius</li>
-<li>Nervus cutaneus</li>
-<li>Nervus mixtus</li>
-<li>Ramus cutaneus nervi</li>
-<li>Ramus articularis nervi</li>
-<li>Ramus muscularis nervi</li>
-<li>Ramus autonomicus nervi</li>
-<li>Ramus communicans nervi</li>
-<li>Ramus ganglionicus nervi</li>
+<li>Nervus sensorius
+<ol class="t1">
+    <li>Nervus cutaneus</li>
+</ol>
+</li>
+<li>Nervus mixtus
+<ol class="t1">
+    <li>Ramus cutaneus nervi</li>
+    <li>Ramus articularis nervi</li>
+    <li>Ramus muscularis nervi</li>
+    <li>Ramus autonomicus nervi</li>
+    <li>Ramus communicans nervi</li>
+    <li>Ramus ganglionicus nervi</li>
+</ol>
+</li>
 <li>Nervus autonomicus</li>
 <li>Nervus cranialis</li>
-<li>Nervus spinalis</li>
-<li>Truncus nervi spinalis</li>
-<li>Radix anterior nervi spinalis</li>
-<li>Radix posterior nervi spinalis</li>
-<li>Ramus anterior nervi spinalis</li>
-<li>Ramus meningeus nervi spinalis</li>
-<li>Ramus communicans griseus nervi spinalis</li>
-<li>Ramus communicans albus nervi spinalis</li>
-<li>Ramus posterior nervi spinalis</li>
-<li>Ramus posterior medialis nervi spinalis</li>
-<li>Ramus posterior lateralis nervi spinalis</li>
+<li>Nervus spinalis
+<ol class="t1">
+    <li>Truncus nervi spinalis
+    <ol class="t2">
+        <li>Radix anterior nervi spinalis</li>
+        <li>Radix posterior nervi spinalis</li>
+        <li>Ramus anterior nervi spinalis
+        <ol class="t3">
+            <li>Ramus meningeus nervi spinalis</li>
+            <li>Ramus communicans griseus nervi spinalis</li>
+            <li>Ramus communicans albus nervi spinalis</li>
+        </ol>
+        </li>
+        <li>Ramus posterior nervi spinalis
+        <ol class="t3">
+            <li>Ramus posterior medialis nervi spinalis</li>
+            <li>Ramus posterior lateralis nervi spinalis</li>
+        </ol>
+        </li>
+    </ol>
+    </li>
+</ol>
+</li>
 
 <li class="ta-heading">Nervus</li>
 <li>Epineurium</li>
 <li>Perineurium</li>
-<li>Fasciculus nervi</li>
-<li>Endoneurium</li>
-<li>Neurofibrae periphericae</li>
+<li>Fasciculus nervi
+<ol class="t1">
+    <li>Endoneurium</li>
+    <li>Neurofibrae periphericae</li>
+</ol>
+</li>
 
 <li class="ta-heading">Radices nervorum</li>
-<li>Radix nervi</li>
-<li>Radicula nervi</li>
+<li>Radix nervi
+<ol class="t1">
+    <li>Radicula nervi</li>
+</ol>
+</li>
 <li>Cauda equina</li>
 
 <li class="ta-heading">Ganglia</li>
-<li>Ganglia sensoria</li>
-<li>Ganglion sensorium nervi cranialis</li>
-<li>Ganglion spinale</li>
-<li>Ganglia autonomica</li>
-<li>Ganglion sympathicum</li>
-<li>Ganglion parasympathicum</li>
-<li>Ganglion viscerale</li>
+<li>Ganglia sensoria
+<ol class="t1">
+    <li>Ganglion sensorium nervi cranialis</li>
+    <li>Ganglion spinale</li>
+</ol>
+</li>
+<li>Ganglia autonomica
+<ol class="t1">
+    <li>Ganglion sympathicum</li>
+    <li>Ganglion parasympathicum</li>
+    <li>Ganglion viscerale</li>
+</ol>
+</li>
 
 <li class="ta-heading">Plexus nervosi</li>
 <li>Plexus nervorum spinalium</li>
-<li>Plexus autonomici</li>
-<li>Plexus visceralis</li>
-<li>Plexus perivascularis</li>
-<li>Plexus periarterialis</li>
+<li>Plexus autonomici
+<ol class="t1">
+    <li>Plexus visceralis</li>
+    <li>Plexus perivascularis
+    <ol class="t2">
+        <li>Plexus periarterialis</li>
+    </ol>
+    </li>
+</ol>
+</li>
 
 <li class="ta-heading">Nervi craniales</li>
 
@@ -10020,149 +10208,248 @@ pointer-events: none;
 
 <li class="ta-heading">Nervus opticus</li>
 <li>Vagina externa nervi optici</li>
-<li>Vagina interna nervi optici</li>
-<li>Spatium subarachnoidale nervi optici</li>
+<li>Vagina interna nervi optici
+<ol class="t1">
+    <li>Spatium subarachnoidale nervi optici</li>
+</ol>
+</li>
 
 <li class="ta-heading">Nervus oculomotoricus</li>
 <li>Ramus superior nervi oculomotorii</li>
-<li>Ramus inferior nervi oculomotorii</li>
-<li>Ramus ganglionicus ciliaris nervi oculomotorii</li>
+<li>Ramus inferior nervi oculomotorii
+<ol class="t1">
+    <li>Ramus ganglionicus ciliaris nervi oculomotorii</li>
+</ol>
+</li>
 
 <li class="ta-heading">Nervus trochlearis</li>
 
 <li class="ta-heading">Nervus trigeminus</li>
-<li>Radix sensoria nervi trigemini</li>
-<li>Ganglion trigeminale</li>
+<li>Radix sensoria nervi trigemini
+<ol class="t1">
+    <li>Ganglion trigeminale</li>
+</ol>
+</li>
 <li>Radix motoria nervi trigemini</li>
 
 <li class="ta-heading">Nervus opthalmicus</li>
 <li>Ramus tentorius nervi opthalmici</li>
 <li>Nervus lacrimalis</li>
-<li>Nervus frontalis</li>
-<li>Nervus supraorbitalis</li>
-<li>Ramus lateralis nervi supraorbitalis</li>
-<li>Ramus medialis nervi supraorbitalis</li>
-<li>Nervus supratrochlearis</li>
-<li>Nervus nasociliaris</li>
-<li>Ramus ganglionicus ciliaris nervi nasociliaris</li>
-<li>Nervi ciliares longi</li>
-<li>Nervus ethmoideus posterior</li>
-<li>Nervus ethmoideus anterior</li>
-<li>Rami nasales interni nervi ethmoidei anterioris</li>
-<li>Rami nasales laterales nervi ethmoidei anterioris</li>
-<li>Rami nasales mediales nervi ethmoidei anterioris</li>
-<li>Ramus nasalis externus nervi ethmoidei anterioris</li>
-<li>Ramus meningeus anterior nervi ethmoidei anterioris</li>
-<li>Nervus infratrochlearis</li>
-<li>Rami palpebrales nervi infratrochlearis</li>
+<li>Nervus frontalis
+<ol class="t1">
+    <li>Nervus supraorbitalis
+    <ol class="t2">
+        <li>Ramus lateralis nervi supraorbitalis</li>
+        <li>Ramus medialis nervi supraorbitalis</li>
+    </ol>
+    </li>
+    <li>Nervus supratrochlearis</li>
+</ol>
+</li>
+<li>Nervus nasociliaris
+<ol class="t1">
+    <li>Ramus ganglionicus ciliaris nervi nasociliaris</li>
+    <li>Nervi ciliares longi</li>
+    <li>Nervus ethmoideus posterior</li>
+    <li>Nervus ethmoideus anterior
+    <ol class="t2">
+        <li>Rami nasales interni nervi ethmoidei anterioris
+        <ol class="t3">
+            <li>Rami nasales laterales nervi ethmoidei anterioris</li>
+            <li>Rami nasales mediales nervi ethmoidei anterioris</li>
+        </ol>
+        </li>
+        <li>Ramus nasalis externus nervi ethmoidei anterioris</li>
+        <li>Ramus meningeus anterior nervi ethmoidei anterioris</li>
+    </ol>
+    </li>
+    <li>Nervus infratrochlearis
+    <ol class="t2">
+        <li>Rami palpebrales nervi infratrochlearis</li>
+    </ol>
+    </li>
+</ol>
+</li>
 
 <li class="ta-heading">Nervus maxillaris</li>
 <li>Ramus meningeus nervi maxillaris</li>
 <li>Rami ganglionici pterygopalatini nervi maxillaris</li>
 <li>Rami nasales posteriores superiores laterales nervi maxillaris</li>
 <li>Rami nasales posteriores superiores mediales nervi maxillaris</li>
-<li>Nervus nasopalatinus</li>
-<li>Rami gingivales nervi nasopalatini</li>
+<li>Nervus nasopalatinus
+<ol class="t1">
+    <li>Rami gingivales nervi nasopalatini</li>
+</ol>
+</li>
 <li>Nervus pharyngeus</li>
-<li>Nervus palatinus major</li>
-<li>Rami nasales posteriores inferiores nervi palatini majoris</li>
-<li>Rami gingivales nervi palatini majoris</li>
-<li>Nervi palatini minores</li>
-<li>Nervus palatinus medius</li>
-<li>Nervus palatinus posterior</li>
-<li>Rami tonsillares nervorum palatinorum majorum</li>
-<li>Nervus zygomaticus</li>
-<li>Nervus zygomaticotemporalis</li>
-<li>(Ramus communicans lacrimalis nervi zygomaticotemporalis</li>
-<li>Nervus zygomaticofacialis</li>
+<li>Nervus palatinus majo
+<ol class="t1">
+    <li>Rami nasales posteriores inferiores nervi palatini majoris</li>
+    <li>Rami gingivales nervi palatini majoris</li>
+</ol>
+</li>
+<li>Nervi palatini minores
+<ol class="t1">
+    <li>Nervus palatinus medius</li>
+    <li>Nervus palatinus posterior</li>
+    <li>Rami tonsillares nervorum palatinorum majorum</li>
+</ol>
+</li>
+<li>Nervus zygomaticus
+<ol class="t1">
+    <li>Nervus zygomaticotemporalis
+    <ol class="t2">
+        <li>(Ramus communicans lacrimalis nervi zygomaticotemporalis)</li>
+    </ol>
+    </li>
+    <li>Nervus zygomaticofacialis</li>
+</ol>
+</li>
 <li>Nervus alveolaris superior posterior</li>
-<li>Plexus dentalis superior</li>
-<li>Rami dentales superiores nervorum alveolarium superiorum</li>
-<li>Rami gingivales nervorum alveolarium superiorum</li>
-<li>Nervus infraorbitalis</li>
-<li>Nervus alveolaris superior medius</li>
-<li>Nervus alveolaris superior anterior</li>
-<li>Rami palpebrales nervi infraorbitalis</li>
-<li>Rami nasales externi nervi infraorbitalis</li>
-<li>Rami nasales interni nervi infraorbitalis</li>
-<li>Rami labiales superiores nervi infraorbitalis</li>
+<li>Plexus dentalis superior
+<ol class="t1">
+    <li>Rami dentales superiores nervorum alveolarium superiorum</li>
+    <li>Rami gingivales nervorum alveolarium superiorum</li>
+</ol>
+</li>
+<li>Nervus infraorbitalis
+<ol class="t1">
+    <li>Nervus alveolaris superior medius</li>
+    <li>Nervus alveolaris superior anterior</li>
+    <li>Rami palpebrales nervi infraorbitalis</li>
+    <li>Rami nasales externi nervi infraorbitalis</li>
+    <li>Rami nasales interni nervi infraorbitalis</li>
+    <li>Rami labiales superiores nervi infraorbitalis</li>
+</ol>
+</li>
 
 <li class="ta-heading">Nervus mandibularis</li>
 <li>Ramus meningeus nervi mandibularis</li>
 <li>Rami ganglionici otici nervi mandibularis</li>
-<li>Divisio anterior nervi mandibularis</li>
-<li>Nervus pterygoideus medialis</li>
-<li>Nervus tensoris veli palatini</li>
-<li>Nervus tensoris tympani</li>
-<li>Nervus massetericus</li>
-<li>Nervi temporales profundi</li>
-<li>Nervus temporalis profundus posterior</li>
-<li>Nervus temporalis profundus anterior</li>
-<li>Nervus pterygoideus lateralis</li>
-<li>Nervus buccalis</li>
-<li>Rami gingivales nervi buccalis</li>
-<li>Divisio posterior nervi mandibularis</li>
-<li>Nervus auriculotemporalis</li>
-<li>Nervus meatus acustici externi</li>
-<li>Rami nervi auriculotemporalis membranae tympani</li>
-<li>Rami parotidei nervi auriculotemporalis</li>
-<li>Nervi auriculares anteriores</li>
-<li>Rami temporales superficiales nervi auriculotemporalis</li>
-<li>Nervus lingualis</li>
-<li>Rami nervi lingualis isthmi facium</li>
-<li>Nervus sublingualis</li>
-<li>Rami linguales nervi lingualis</li>
-<li>Ramus posterior ganglionicus submandibularis nervi lingualis</li>
-<li>(Rami ganglionici sublinguales nervi lingualis)</li>
-<li>Rami gingivales nervi lingualis</li>
-<li>Nervus alveolaris inferior</li>
-<li>Nervus mylohyoideus</li>
-<li>Plexus dentalis inferior</li>
-<li>Rami dentales nervi alveolaris inferioris</li>
-<li>Rami gingivales nervi alveolaris inferioris</li>
-<li>Nervus mentalis</li>
-<li>Ramus mentalis nervi mentalis</li>
-<li>Rami labiales inferiores nervi mentalis</li>
-<li>Rami gingivales nervi mentalis</li>
+<li>Divisio anterior nervi mandibularis
+<ol class="t1">
+    <li>Nervus pterygoideus medialis</li>
+    <li>Nervus tensoris veli palatini</li>
+    <li>Nervus tensoris tympani</li>
+    <li>Nervus massetericus</li>
+    <li>Nervi temporales profundi
+    <ol class="t2">
+        <li>Nervus temporalis profundus posterior</li>
+        <li>Nervus temporalis profundus anterior</li>
+    </ol>
+    </li>
+    <li>Nervus pterygoideus lateralis</li>
+    <li>Nervus buccalis
+    <ol class="t2">
+        <li>Rami gingivales nervi buccalis</li>
+    </ol>
+    </li>
+</ol>
+</li>
+<li>Divisio posterior nervi mandibularis
+<ol class="t1">
+    <li>Nervus auriculotemporalis
+    <ol class="t2">
+        <li>Nervus meatus acustici externi</li>
+        <li>Rami nervi auriculotemporalis membranae tympani</li>
+        <li>Rami parotidei nervi auriculotemporalis</li>
+        <li>Nervi auriculares anteriores</li>
+        <li>Rami temporales superficiales nervi auriculotemporalis</li>
+    </ol>
+    </li>
+    <li>Nervus lingualis
+    <ol class="t2">
+        <li>Rami nervi lingualis isthmi facium</li>
+        <li>Nervus sublingualis</li>
+        <li>Rami linguales nervi lingualis</li>
+        <li>Ramus posterior ganglionicus submandibularis nervi lingualis</li>
+        <li>(Rami ganglionici sublinguales nervi lingualis)</li>
+        <li>Rami gingivales nervi lingualis</li>
+    </ol>
+    </li>
+    <li>Nervus alveolaris inferior
+    <ol class="t2">
+        <li>Nervus mylohyoideus</li>
+        <li>Plexus dentalis inferior
+        <ol class="t3">
+            <li>Rami dentales nervi alveolaris inferioris</li>
+            <li>Rami gingivales nervi alveolaris inferioris</li>
+        </ol>
+        </li>
+        <li>Nervus mentalis
+        <ol class="t3">
+            <li>Rami mentales nervi mentalis</li>
+            <li>Rami labiales inferiores nervi mentalis</li>
+            <li>Rami gingivales nervi mentalis</li>
+        </ol>
+        </li>
+    </ol>
+    </li>
+</ol>
+</li>
 
 <li class="ta-heading">Nervus abducens</li>
 
 <li class="ta-heading">Nervus facialis</li>
 <li>Radix motoria nervi facialis</li>
-<li>Radix sensoria nervi facialis</li>
-<li>Ganglion geniculi</li>
+<li>Radix sensoria nervi facialis
+<ol class="t1">
+    <li>Ganglion geniculi</li>
+</ol>
+</li>
 <li>Geniculum nervi facialis</li>
-<li>Nervus petrosus major</li>
-<li>Nervus canalis pterygoidei</li>
+<li>Nervus petrosus major
+<ol class="t1">
+    <li>Nervus canalis pterygoidei</li>
+</ol>
+</li>
 <li>Nervus stapedius</li>
-<li>Chorda tympani</li>
-<li>Ramus ganglionicus oticus chordae tympani</li>
-<li>Nervus facialis proprius</li>
-<li>Nervus auricularis posterior</li>
-<li>Ramus occipitalis nervi auricularis posterioris</li>
-<li>Ramus auricularis nervi auricularis posterioris</li>
-<li>Ramus digastricus nervi facialis</li>
-<li>Ramus stylohyoideus nervi facialis</li>
-<li>(Ramus lingualis nervi facialis</li>
-<li>Plexus intraparotideus</li>
-<li>Rami temporales nervi facialis</li>
-<li>Rami zygomaticis nervi facialis</li>
-<li>Rami buccales nervi facialis</li>
-<li>Ramus marginalis mandibularis nervi facialis</li>
-<li>Ramus cervicalis nervi facialis</li>
+<li>Chorda tympani
+<ol class="t1">
+    <li>Ramus ganglionicus oticus chordae tympani</li>
+</ol>
+</li>
+<li>Nervus facialis proprius
+<ol class="t1">
+    <li>Nervus auricularis posterior
+    <ol class="t2">
+        <li>Ramus occipitalis nervi auricularis posterioris</li>
+        <li>Ramus auricularis nervi auricularis posterioris</li>
+    </ol>
+    </li>
+    <li>Ramus digastricus nervi facialis</li>
+    <li>Ramus stylohyoideus nervi facialis</li>
+    <li>(Ramus lingualis nervi facialis)</li>
+    <li>Plexus intraparotideus
+    <ol class="t2">
+        <li>Rami temporales nervi facialis</li>
+        <li>Rami zygomaticis nervi facialis</li>
+        <li>Rami buccales nervi facialis</li>
+        <li>Ramus marginalis mandibularis nervi facialis</li>
+        <li>Ramus cervicalis nervi facialis</li>
+    </ol>
+    </li>
+</ol>
+</li>
 
 <li class="ta-heading">Nervus vestibulocochlearis</li>
 
 <li class="ta-heading">Nervus vestibularis</li>
 <li>Ganglion vestibulare</li>
 <li>Ramus communicans cochlearis nervi vestibularis</li>
-<li>Ramus superior nervi vestibularis</li>
-<li>Nervus utricularis</li>
-<li>Nervus ampullaris anterior</li>
-<li>Nervus ampullaris lateralis</li>
-<li>Ramus inferior nervi vestibularis</li>
-<li>Nervus ampullaris posterior</li>
-<li>Nervus saccularis</li>
+<li>Ramus superior nervi vestibularis
+<ol class="t1">
+    <li>Nervus utricularis</li>
+    <li>Nervus ampullaris anterior</li>
+    <li>Nervus ampullaris lateralis</li>
+</ol>
+</li>
+<li>Ramus inferior nervi vestibularis
+<ol class="t1">
+    <li>Nervus ampullaris posterior</li>
+    <li>Nervus saccularis</li>
+</ol>
+</li>
 
 <li class="ta-heading">Nervus cochlearis</li>
 <li>Ganglion cochleare</li>
@@ -10170,10 +10457,16 @@ pointer-events: none;
 <li class="ta-heading">Nervus glossopharyngeus</li>
 <li>Ganglion superius nervi glossopharyngei</li>
 <li>Ganglion superius nervi glossopharyngei</li>
-<li>Nervus tympanicus</li>
-<li>Plexus tympanicus</li>
-<li>Ramus tubarius nervi tympanici</li>
-<li>Nervus petrosus minor</li>
+<li>Nervus tympanicus
+<ol class="t1">
+    <li>Plexus tympanicus
+    <ol class="t2">
+        <li>Ramus tubarius nervi tympanici</li>
+        <li>Nervus petrosus minor</li>
+    </ol>
+    </li>
+</ol>
+</li>
 <li>Nervus sinus carotidis</li>
 <li>Ramus stylopharyngeus nervi glossopharyngei</li>
 <li>Rami pharyngei nervi glossopharyngei</li>
@@ -10185,18 +10478,27 @@ pointer-events: none;
 <li>Ramus meningeus nervi vagi</li>
 <li>Ramus auricularis nervi vagi</li>
 <li>Ganglion inferius nervi vagi</li>
-<li>Ramus pharyngeus nervi vagi</li>
-<li>Plexus pharyngeus</li>
-<li>Nervus laryngeus superior</li>
-<li>Ramus externus nervi laryngei superioris</li>
-<li>Ramus internus nervi laryngei superioris</li>
+<li>Ramus pharyngeus nervi vagi
+<ol class="t1">
+    <li>Plexus pharyngeus</li>
+</ol>
+</li>
+<li>Nervus laryngeus superior
+<ol class="t1">
+    <li>Ramus externus nervi laryngei superioris</li>
+    <li>Ramus internus nervi laryngei superioris</li>
+</ol>
+</li>
 <li>Rami cardiaci cervicales superiores nervi vagi</li>
 <li>Rami cardiaci cervicales inferiores nervi vagi</li>
-<li>Nervus laryngeus recurrens</li>
-<li>Rami tracheales nervi laryngei recurrentis</li>
-<li>Rami oesophagei nervi laryngei recurrentis</li>
-<li>Rami pharyngei nervi laryngei recurrentis</li>
-<li>Rami laryngei nervi laryngei recurrentis</li>
+<li>Nervus laryngeus recurrens
+<ol class="t1">
+    <li>Rami tracheales nervi laryngei recurrentis</li>
+    <li>Rami oesophagei nervi laryngei recurrentis</li>
+    <li>Rami pharyngei nervi laryngei recurrentis</li>
+    <li>Rami laryngei nervi laryngei recurrentis</li>
+</ol>
+</li>
 <li>Rami cardiaci thoracici nervi vagi</li>
 <li>Rami bronchiales nervi vagi</li>
 <li>Rami oesophagei nervi vagi</li>
@@ -10232,40 +10534,63 @@ pointer-events: none;
 <li class="ta-heading">Plexus cervicalis</li>
 
 <li class="ta-heading">Rami profundi plexus cervicalis</li>
-<li>Ansa cervicalis</li>
-<li>Radix inferior ansae cervicalis</li>
-<li>Rami infrahyoidei ansae cervicalis</li>
+<li>Ansa cervicalis
+<ol class="t1">
+    <li>Radix inferior ansae cervicalis</li>
+    <li>Rami infrahyoidei ansae cervicalis</li>
+</ol>
+</li>
 <li>Rami musculares plexus cervicalis</li>
-<li>Nervus phrenicus</li>
-<li>Ramus pericardiacus nervi phrenici</li>
-<li>Rami phrenicoabdominales nervi phrenici</li>
+<li>Nervus phrenicus
+<ol class="t1">
+    <li>Ramus pericardiacus nervi phrenici</li>
+    <li>Rami phrenicoabdominales nervi phrenici</li>
+</ol>
+</li>
 
 <li class="ta-heading">Rami superficiales plexus cervicalis</li>
 <li>Nervus occipitalis minor</li>
-<li>Nervus auricularis magnus</li>
-<li>Ramus posterior nervi auricularis magni</li>
-<li>Ramus anterior nervi auricularis magni</li>
-<li>Nervus transversus colli</li>
-<li>Rami superiores nervi transversi colli</li>
-<li>Rami inferiores nervi transversi colli</li>
-<li>Nervi supraclaviculares</li>
-<li>Nervi suprascapulares mediales</li>
-<li>Nervi suprascapulares intermedii</li>
-<li>Nervi suprascapulares laterales</li>
+<li>Nervus auricularis magnus
+<ol class="t1">
+    <li>Ramus posterior nervi auricularis magni</li>
+    <li>Ramus anterior nervi auricularis magni</li>
+</ol>
+</li>
+<li>Nervus transversus colli
+<ol class="t1">
+    <li>Rami superiores nervi transversi colli</li>
+    <li>Rami inferiores nervi transversi colli</li>
+</ol>
+</li>
+<li>Nervi supraclaviculares
+<ol class="t1">
+    <li>Nervi suprascapulares mediales</li>
+    <li>Nervi suprascapulares intermedii</li>
+    <li>Nervi suprascapulares laterales</li>
+</ol>
+</li>
 
 <li class="ta-heading">Plexus brachialis</li>
 
 <li class="ta-heading">Pars supraclavicularis plexus brachialis</li>
 <li>Radices plexus brachialis</li>
-<li>Truncus superior plexus brachialis</li>
-<li>Divisio anterior trunci superioris plexus brachialis</li>
-<li>Divisio posterior trunci superioris plexus brachialis</li>
-<li>Truncus medius plexus brachialis</li>
-<li>Divisio anterior trunci medii plexus brachialis</li>
-<li>Divisio posterior trunci medii plexus brachialis</li>
-<li>Truncus inferior plexus brachialis</li>
-<li>Divisio anterior trunci inferioris plexus brachialis</li>
-<li>Divisio posterior trunci inferioris plexus brachialis</li>
+<li>Truncus superior plexus brachialis
+<ol class="t1">
+    <li>Divisio anterior trunci superioris plexus brachialis</li>
+    <li>Divisio posterior trunci superioris plexus brachialis</li>
+</ol>
+</li>
+<li>Truncus medius plexus brachialis
+<ol class="t1">
+    <li>Divisio anterior trunci medii plexus brachialis</li>
+    <li>Divisio posterior trunci medii plexus brachialis</li>
+</ol>
+<li>Truncus inferior plexus brachialis
+<ol class="t1">
+    <li>Divisio anterior trunci inferioris plexus brachialis</li>
+    <li>Divisio posterior trunci inferioris plexus brachialis</li>
+</ol>
+</li>
 
 <li class="ta-heading">Rami supraclaviculares plexus brachialis</li>
 <li>Ramu musculares plexus brachialis</li>
@@ -10281,47 +10606,83 @@ pointer-events: none;
 <li>Fasciculus posterior plexus brachialis</li>
 
 <li class="ta-heading">Rami fasciculi lateralis plexus brachialis</li>
-<li>Nervus pectoralis lateralis</li>
-<li>Ansa pectoralis</li>
-<li>Nervus musculocutaneus</li>
-<li>Ramu musculares nervi musculocutalei</li>
-<li>Nervus cutaneus lateralis antebrachii</li>
+<li>Nervus pectoralis lateralis
+<ol class="t1">
+    <li>Ansa pectoralis</li>
+</ol>
+</li>
+<li>Nervus musculocutaneus
+<ol class="t1">
+    <li>Ramu musculares nervi musculocutalei</li>
+    <li>Nervus cutaneus lateralis antebrachii</li>
+</ol>
+</li>
 <li>Radix lateralis nervi mediani</li>
 <li>(Radix lateralis nervi ulnaris)</li>
 
 <li class="ta-heading">Rami fasciculi posterioris plexus brachialis</li>
-<li>Nervi subscapulares</li>
-<li>Nervus subscapularis superior</li>
-<li>Nervus subscapularis inferior</li>
+<li>Nervi subscapulares
+<ol class="t1">
+    <li>Nervus subscapularis superior</li>
+    <li>Nervus subscapularis inferior</li>
+</ol>
+</li>
 <li>Nervus thoracodorsalis</li>
-<li>Nervus radialis</li>
-<li>Nervus cutaneus posterior brachii</li>
-<li>Nervus cutaneus inferior lateralis brachii</li>
-<li>Nervus cutaneus posterior antebrachii</li>
-<li>Rami musculares nervi radialis</li>
-<li>Ramus profundus nervi radialis</li>
-<li>Nervus interosseus posterior antebrachii</li>
-<li>Ramus superficialis nervi radialis</li>
-<li>Rami digitales dorsales nervi radialis</li>
-<li>Nervus axillaris</li>
-<li>Rami musculares nervi axillaris</li>
-<li>Nervus cutaneus lateralis superior brachii</li>
+<li>Nervus radialis
+<ol class="t1">
+    <li>Nervus cutaneus posterior brachii</li>
+    <li>Nervus cutaneus inferior lateralis brachii</li>
+    <li>Nervus cutaneus posterior antebrachii</li>
+    <li>Rami musculares nervi radialis</li>
+    <li>Ramus profundus nervi radialis
+    <ol class="t2">
+        <li>Nervus interosseus posterior antebrachii</li>
+    </ol>
+    </li>
+    <li>Ramus superficialis nervi radialis
+    <ol class="t2">
+        <li>Rami digitales dorsales nervi radialis</li>
+    </ol>
+    </li>
+</ol>
+</li>
+<li>Nervus axillaris
+<ol class="t1">
+    <li>Rami musculares nervi axillaris</li>
+    <li>Nervus cutaneus lateralis superior brachii</li>
+</ol>
+</li>
 
 <li class="ta-heading">Rami fasciculi medialis plexus brachialis</li>
 <li>Nervus pectoralis medialis</li>
 <li>Nervus cutaneus medialis brachii</li>
-<li>Nervus cutaneus medialis antebrachii</li>
-<li>Ramus anterior nervi cutanei medialis antebrachii</li>
-<li>Ramus posterior nervi cutanei medialis antebrachii</li>
-<li>Nervus ulnaris</li>
-<li>Rami musculares nervi ilnaris</li>
-<li>Ramus dorsalis nervi ulnaris</li>
-<li>Rami digitales dorsales nervi ulnaris</li>
-<li>Ramus palmaris nervi ulnaris</li>
-<li>Ramus superficialis nervi ulnaris</li>
-<li>Rami digitales palmares communes nervi ulnaris</li>
-<li>Rami digitales palmares proprii nervi ulnaris</li>
-<li>Ramus profundus nervi ulnaris</li>
+<li>Nervus cutaneus medialis antebrachii
+<ol class="t1">
+    <li>Ramus anterior nervi cutanei medialis antebrachii</li>
+    <li>Ramus posterior nervi cutanei medialis antebrachii</li>
+</ol>
+</li>
+<li>Nervus ulnaris
+<ol class="t1">
+    <li>Rami musculares nervi ilnaris</li>
+    <li>Ramus dorsalis nervi ulnaris
+    <ol class="t2">
+        <li>Rami digitales dorsales nervi ulnaris</li>
+    </ol>
+    </li>
+    <li>Ramus palmaris nervi ulnaris</li>
+    <li>Ramus superficialis nervi ulnaris
+    <ol class="t2">
+        <li>Rami digitales palmares communes nervi ulnaris
+        <ol class="t3">
+            <li>Rami digitales palmares proprii nervi ulnaris</li>
+        </ol>
+        </li>
+        <li>Ramus profundus nervi ulnaris</li>
+    </ol>
+    </li>
+</ol>
+</li>
 <li>Radix medialis nervi ulnaris</li>
 
 <li class="ta-heading">Nervus medianus</li>
@@ -10330,8 +10691,11 @@ pointer-events: none;
 <li>Ramus palmaris nervi mediani</li>
 <li>(Ramus communicans ulnaris nervi mediani)</li>
 <li>Ramus recurrens nervi mediani</li>
-<li>Rami digitales palmares communes nervi mediani</li>
-<li>Rami digitales palmares proprii nervi mediani</li>
+<li>Rami digitales palmares communes nervi mediani
+<ol class="t1">
+    <li>Rami digitales palmares proprii nervi mediani</li>
+</ol>
+</li>
 
 <li class="ta-heading">Nervi thoracici</li>
 
@@ -10339,24 +10703,45 @@ pointer-events: none;
 <li>Rami cutanei posteriores nervorum thoracicorum</li>
 
 <li class="ta-heading">Rami anteriores nervorum thoracicorum</li>
-<li>Nervi intercostales</li>
-<li>Nervus intercostalis</li>
-<li>Rami musculares nervi intercostalis</li>
-<li>Ramus collateralis nervi intercostalis</li>
-<li>Ramus cutaneus lateralis nervi intercostalis</li>
-<li>Nervus intercostobrachialis</li>
-<li>(Nervus intercostobrachialis accessorius</li>
-<li>Ramus cutaneus lateralis pectoralis nervi intercostalis</li>
-<li>Rami mammarii laterales nervi intercostales</li>
-<li>Ramus cutaneus lateralis abdominalis nervi intercostalis</li>
-<li>Ramus cutaneus anterior nervi intercostalis</li>
-<li>Ramus cutaneus anterior pectoralis nervi intercostalis</li>
-<li>Rami mammarii mediales nervi intercostales</li>
-<li>Ramus cutaneus anterior abdominalis nervi intercostalis</li>
-<li>Nervus subcostalis</li>
-<li>Rami musculares nervi subcostalis</li>
-<li>Ramus cutaneus lateralis nervi subcostalis</li>
-<li>Ramus cutaneus anterior nervi subcostalis</li>
+<li>Nervi intercostales
+<ol class="t1">
+    <li>Nervus intercostalis
+    <ol class="t2">
+        <li>Rami musculares nervi intercostalis</li>
+        <li>Ramus collateralis nervi intercostalis</li>
+        <li>Ramus cutaneus lateralis nervi intercostalis
+        <ol class="t3">
+            <li>Nervus intercostobrachialis</li>
+            <li>(Nervus intercostobrachialis accessorius)</li>
+            <li>Ramus cutaneus lateralis pectoralis nervi intercostalis
+            <ol class="t4">
+                <li>Rami mammarii laterales nervi intercostales</li>
+            </ol>
+            </li>
+            <li>Ramus cutaneus lateralis abdominalis nervi intercostalis</li>
+        </ol>
+        </li>
+        <li>Ramus cutaneus anterior nervi intercostalis
+        <ol class="t3">
+            <li>Ramus cutaneus anterior pectoralis nervi intercostalis
+            <ol class="t4">
+                <li>Rami mammarii mediales nervi intercostales</li>
+            </ol>
+            </li>
+            <li>Ramus cutaneus anterior abdominalis nervi intercostalis</li>
+        </ol>
+        </li>
+    </ol>
+    </li>
+</ol>
+</li>
+<li>Nervus subcostalis
+<ol class="t1">
+    <li>Rami musculares nervi subcostalis</li>
+    <li>Ramus cutaneus lateralis nervi subcostalis</li>
+    <li>Ramus cutaneus anterior nervi subcostalis</li>
+</ol>
+</li>
 
 <li class="ta-heading">Nervi lumbales</li>
 <li>(Nervus furcalis)</li>
@@ -10367,17 +10752,26 @@ pointer-events: none;
 <li>Plexus lumbalis posterior</li>
 
 <li class="ta-heading">Rami anteriores nervorum lumnalium</li>
-<li>Nervus iliohypogastricus</li>
-<li>Ramus cutaneus lateralis nervi iliohypogastrici</li>
-<li>Ramus cutaneus anterior nervi iliohypogastrici</li>
-<li>Nervus ilioinguinalis</li>
-<li><i>(f.) </i>Nervi labiales anteriores</li>
-<li><i>(m.) </i>Nervi scrotales anteriores</li>
+<li>Nervus iliohypogastricus
+<ol class="t1">
+    <li>Ramus cutaneus lateralis nervi iliohypogastrici</li>
+    <li>Ramus cutaneus anterior nervi iliohypogastrici</li>
+</ol>
+</li>
+<li>Nervus ilioinguinalis
+<ol class="t1">
+    <li><i>(f.) </i>Nervi labiales anteriores</li>
+    <li><i>(m.) </i>Nervi scrotales anteriores</li>
+</ol>
+</li>
 <li>Divisiones posteriores ramorum anteriorum nervorum lumbalium</li>
 <li>Divisiones anteriores ramorum anteriorum nervorum lumbalium</li>
-<li>Truncus lumbosacralis</li>
-<li>Divisio posterior trunci lumbosacralis</li>
-<li>Divisio anterior trunci lumbosacralis</li>
+<li>Truncus lumbosacralis
+<ol class="t1">
+    <li>Divisio posterior trunci lumbosacralis</li>
+    <li>Divisio anterior trunci lumbosacralis</li>
+</ol>
+</li>
 
 <li class="ta-heading">Nervi sacrales</li>
 
@@ -10400,23 +10794,41 @@ pointer-events: none;
 
 <li class="ta-heading">Rami partis posterioris plexus lumbalis</li>
 <li>Nervus cutaneus lateralis femoris</li>
-<li>Nervus femoralis</li>
-<li>Rami musculares nervi femoralis</li>
-<li>Rami cutanei anteriores nervi femoralis</li>
-<li>Nervus saphenus</li>
-<li>Ramus infrapatellaris nervi sapheni</li>
-<li>Rami cutanei mediales cruris nervi sapheni</li>
+<li>Nervus femoralis
+<ol class="t1">
+    <li>Rami musculares nervi femoralis</li>
+    <li>Rami cutanei anteriores nervi femoralis</li>
+    <li>Nervus saphenus
+    <ol class="t2">
+        <li>Ramus infrapatellaris nervi sapheni</li>
+        <li>Rami cutanei mediales cruris nervi sapheni</li>
+    </ol>
+    </li>
+</ol>
+</li>
 
 <li class="ta-heading">Rami partis anterioris plexus lumbalis</li>
-<li>Nervus genitofemoralis</li>
-<li>Ramus genitalis nervi genitofemoralis</li>
-<li>Ramus femoralis nervi genitofemoralis</li>
-<li>Nervus obturatorius</li>
-<li>Ramus anterior nervi obturatorii</li>
-<li>Ramus cutaneus nervi obturatorii</li>
-<li>Rami musculares anteriores nervi obturatorii</li>
-<li>Ramus posterior nervi obturatorii</li>
-<li>Rami musculares posteriores nervi obturatorii</li>
+<li>Nervus genitofemoralis
+<ol class="t1">
+    <li>Ramus genitalis nervi genitofemoralis</li>
+    <li>Ramus femoralis nervi genitofemoralis</li>
+</ol>
+</li>
+<li>Nervus obturatorius
+<ol class="t1">
+    <li>Ramus anterior nervi obturatorii
+    <ol class="t2">
+        <li>Ramus cutaneus nervi obturatorii</li>
+        <li>Rami musculares anteriores nervi obturatorii</li>
+    </ol>
+    </li>
+    <li>Ramus posterior nervi obturatorii
+    <ol class="t2">
+        <li>Rami musculares posteriores nervi obturatorii</li>
+    </ol>
+    </li>
+</ol>
+</li>
 <li>(Nervus obturatorius accessorius)</li>
 
 <li class="ta-heading">Plexus sacralis</li>
@@ -10436,16 +10848,28 @@ pointer-events: none;
 <li>Nervus musculi quadrati femoris</li>
 <li>Nervi levatoris ani</li>
 <li>Nervus musculi coccygei</li>
-<li>Nervus pudendalis</li>
-<li>Nervus analis inferior</li>
-<li>Nervus perinealis</li>
-<li>Ramus superficialis nervi perinealis</li>
-<li><i>(f.) </i>Nervi labiales posteriores</li>
-<li><i>(m.) </i>Nervi scrotales posteriores</li>
-<li>Ramus profundus nervi perinealis</li>
-<li>Rami musculares nervi perinealis</li>
-<li><i>(f.) </i>Nervus dorsalis clitoridis</li>
-<li><i>(m.) </i>Nervus dorsalis penis</li>
+<li>Nervus pudendalis
+<ol class="t1">
+    <li>Nervus analis inferior</li>
+    <li>Nervus perinealis
+    <ol class="t2">
+        <li>Ramus superficialis nervi perinealis
+        <ol class="t3">
+            <li><i>(f.) </i>Nervi labiales posteriores</li>
+            <li><i>(m.) </i>Nervi scrotales posteriores</li>
+        </ol>
+        </li>
+        <li>Ramus profundus nervi perinealis
+        <ol class="t3">
+            <li>Rami musculares nervi perinealis</li>
+        </ol>
+        </li>
+    </ol>
+    </li>
+    <li><i>(f.) </i>Nervus dorsalis clitoridis</li>
+    <li><i>(m.) </i>Nervus dorsalis penis</li>
+</ol>
+</li>
 <li>Radix anterior nervi cutanei posterioris femoris</li>
 <li>Radix anterior nervi ischiadici</li>
 
@@ -10455,33 +10879,69 @@ pointer-events: none;
 
 <li class="ta-heading">Nervus ischiadicus</li>
 <li>Rami musculares nervi ischiadici</li>
-<li>Nervus fibularis communis</li>
-<li>Nervus cutaneus lateralis surae</li>
-<li>Ramus communicans suralis nervi fibularis communis</li>
-<li>Nervus fibularis superficialis</li>
-<li>Rami musculares nervi fibularis superficialis</li>
-<li>Nervus cutaneus medialis dorsalis pedis</li>
-<li>Nervus cutaneus intermedius dorsalis pedis</li>
-<li>Rami digitales dorsales nervi fibularis superficialis</li>
-<li>Nervus fibularis profundus</li>
-<li>Rami musculares nervi fibularis profundi</li>
-<li>Rami digitales dorsales nervi fibularis profundi</li>
-<li>Nervus tibialis</li>
-<li>Rami musculares nervi tibialis</li>
-<li>Nervus interosseus cruris</li>
-<li>Nervus cutaneus medialis surae</li>
-<li>Nervus suralis</li>
-<li>Nervus cutaneus lateralis dorsalis pedis</li>
-<li>Rami calcanei laterales nervi suralis</li>
-<li>Rami calcanei laterales nervi suralis</li>
-<li>Nervus plantaris medialis</li>
-<li>Rami digitales plantares communes nervi plantaris medialis</li>
-<li>Rami digitales plantares proprii nervi plantaris medialis</li>
-<li>Nervus plantaris lateralis</li>
-<li>Ramus superficialis nervi plantaris lateralis</li>
-<li>Rami digitales plantares communes nervi plantaris lateralis</li>
-<li>Rami digitales plantares proprii nervi plantaris lateralis</li>
-<li>Ramus profundus nervi plantaris lateralis</li>
+<li>Nervus fibularis communis
+<ol class="t1">
+    <li>Nervus cutaneus lateralis surae</li>
+    <li>Ramus communicans suralis nervi fibularis communis</li>
+    <li>Nervus fibularis superficialis
+    <ol class="t2">
+        <li>Rami musculares nervi fibularis superficialis</li>
+        <li>Nervus cutaneus medialis dorsalis pedis</li>
+        <li>Nervus cutaneus intermedius dorsalis pedis
+        <ol class="t3">
+            <li>Rami digitales dorsales nervi fibularis superficialis</li>
+        </ol>
+        </li>
+    </ol>
+    </li>
+    <li>Nervus fibularis profundus
+    <ol class="t2">
+        <li>Rami musculares nervi fibularis profundi</li>
+        <li>Rami digitales dorsales nervi fibularis profundi</li>
+    </ol>
+    </li>
+</ol>
+</li>
+<li>Nervus tibialis
+<ol class="t1">
+    <li>Rami musculares nervi tibialis</li>
+    <li>Nervus interosseus cruris</li>
+    <li>Nervus cutaneus medialis surae
+    <ol class="t2">
+        <li>Nervus suralis
+        <ol class="t3">
+            <li>Nervus cutaneus lateralis dorsalis pedis</li>
+            <li>Rami calcanei laterales nervi suralis</li>
+        </ol>
+        </li>
+    </ol>
+    </li>
+    <li>Rami calcanei mediales nervi suralis</li>
+    <li>Nervus plantaris medialis
+    <ol class="t2">
+        <li>Rami digitales plantares communes nervi plantaris medialis
+        <ol class="t3">
+            <li>Rami digitales plantares proprii nervi plantaris medialis</li>
+        </ol>
+        </li>
+    </ol>
+    </li>
+    <li>Nervus plantaris lateralis
+    <ol class="t2">
+        <li>Ramus superficialis nervi plantaris lateralis
+        <ol class="t3">
+            <li>Rami digitales plantares communes nervi plantaris lateralis
+            <ol class="t4">
+                <li>Rami digitales plantares proprii nervi plantaris lateralis</li>
+            </ol>
+            </li>
+        </ol>
+        </li>
+        <li>Ramus profundus nervi plantaris lateralis</li>
+    </ol>
+    </li>
+</ol>
+</li>
 
 <li class="ta-heading">Plexus coccygeus</li>
 <li>Nervus anococcygeus</li>
@@ -10492,19 +10952,28 @@ pointer-events: none;
 
 <li class="ta-heading">Truncus sympathicus</li>
 <li>Rami interganglionici</li>
-<li>Ganglia paravertebralia</li>
-<li>Ganglia intermedia</li>
-<li>Ganglia trunci sympathici</li>
-<li>Ganglia cervicalia</li>
-<li>Ganglion cervicale superius</li>
-<li>Ganglion cervicale medium</li>
-<li>(Ganglion vertebrale)</li>
-<li>(Ganglion cervicale inferius)</li>
-<li>Ganglion cervicothoracicum</li>
-<li>Ganglia thoracica</li>
-<li>Ganglia lumbalia</li>
-<li>Ganglia sacralia</li>
-<li>Ganglion impar</li>
+<li>Ganglia paravertebralia
+<ol class="t1">
+    <li>Ganglia intermedia</li>
+    <li>Ganglia trunci sympathici
+    <ol class="t2">
+        <li>Ganglia cervicalia
+        <ol class="t3">
+            <li>Ganglion cervicale superius</li>
+            <li>Ganglion cervicale medium</li>
+            <li>(Ganglion vertebrale)</li>
+            <li>(Ganglion cervicale inferius)</li>
+            <li>Ganglion cervicothoracicum</li>
+        </ol>
+        </li>
+        <li>Ganglia thoracica</li>
+        <li>Ganglia lumbalia</li>
+        <li>Ganglia sacralia</li>
+        <li>Ganglion impar</li>
+    </ol>
+    </li>
+</ol>
+</li>
 
 <li class="ta-heading">Nervi sympathici</li>
 <li>Nervus jugularis</li>
@@ -10516,10 +10985,13 @@ pointer-events: none;
 <li>Ansa subclavia</li>
 <li>Nervus cardiacus cervicalis inferior</li>
 <li>Nervus vertebralis</li>
-<li>Nervi viscerales thoracici</li>
-<li>Nervi cardiaci thoracici</li>
-<li>Nervi pulmonales thoracici</li>
-<li>Nervi oesophagei</li>
+<li>Nervi viscerales thoracici
+<ol class="t1">
+    <li>Nervi cardiaci thoracici</li>
+    <li>Nervi pulmonales thoracici</li>
+    <li>Nervi oesophagei</li>
+</ol>
+</li>
 <li>Nervus splanchnicus thoracicus major</li>
 <li>Nervus splanchnicus thoracicus minor</li>
 <li>Ramus renalis nervi splanchnici thoracici minoris</li>
@@ -10536,15 +11008,21 @@ pointer-events: none;
 
 <li class="ta-heading">Plexus perivasculares</li>
 <li>Plexus caroticus communis</li>
-<li>Plexus caroticus internus</li>
-<li>Radix sympathica ganglii ciliaris</li>
-<li>Nervus petrosus profundus</li>
-<li>Nervi caroticotympanici</li>
-<li>Nervus pinealis</li>
+<li>Plexus caroticus internus
+<ol class="t1">
+    <li>Radix sympathica ganglii ciliaris</li>
+    <li>Nervus petrosus profundus</li>
+    <li>Nervi caroticotympanici</li>
+    <li>Nervus pinealis</li>
+</ol>
+</li>
 <li>Plexus cavernosus</li>
-<li>Plexus caroticus externus</li>
-<li>Radix sympathica ganglii submandibularis</li>
-<li>(Radix sympathica ganglii sublingualis</li>
+<li>Plexus caroticus externus
+<ol class="t1">
+    <li>Radix sympathica ganglii submandibularis</li>
+    <li>(Radix sympathica ganglii sublingualis)</li>
+</ol>
+</li>
 <li>Radix sympathica ganglii otici</li>
 <li>Plexus subclavius</li>
 <li>Plexus autonomicus brachialis</li>
@@ -10556,28 +11034,55 @@ pointer-events: none;
 <li class="ta-heading">Pars craniosacralis divisionis autonomicae</li>
 
 <li class="ta-heading">Pars cranialis divisionis autonomicae</li>
-<li>Ganglion ciliare</li>
-<li>Nervi ciliares breves</li>
-<li>Ganglion pterygopalatinum</li>
-<li>Rami orbitales nervi maxillaris</li>
-<li>Ganglion submandibulare</li>
-<li>Ramus anterior ganglionicus submandibularis nervi lingualis</li>
-<li>Nervi glandulares submandibulares</li>
+<li>Ganglion ciliare
+<ol class="t1">
+    <li>Nervi ciliares breves</li>
+</ol>
+</li>
+<li>Ganglion pterygopalatinum
+<ol class="t1">
+    <li>Rami orbitales nervi maxillaris</li>
+</ol>
+</li>
+<li>Ganglion submandibulare
+<ol class="t1">
+    <li>Ramus anterior ganglionicus submandibularis nervi lingualis</li>
+    <li>Nervi glandulares submandibulares</li>
+</ol>
+</li>
 <li>(Ganglion sublinguale)</li>
-<li>Ganglion oticum</li>
-<li>Ramus ganglionicus oticus nervi auriculotemporalis</li>
+<li>Ganglion oticum
+<ol class="t1">
+    <li>Ramus ganglionicus oticus nervi auriculotemporalis</li>
+</ol>
+</li>
 
 <li class="ta-heading">Pars vagalis divisionis autonomicae</li>
-<li>Truncus vagalis anterior</li>
-<li>Rami gastrici anteriores</li>
-<li>Nervus anterior curvaturae minoris</li>
-<li>Rami hepatici</li>
-<li>Ramus pyloricus</li>
-<li>Truncus vagalis posterior</li>
-<li>Rami gastrici posteriores</li>
-<li>Nervus posterior curvaturae minoris</li>
-<li>Rami coeliaci</li>
-<li>Rami renales</li>
+<li>Truncus vagalis anterior
+<ol class="t1">
+    <li>Rami gastrici anteriores
+    <ol class="t2">
+        <li>Nervus anterior curvaturae minoris</li>
+    </ol>
+    </li>
+    <li>Rami hepatici
+    <ol class="t2">
+        <li>Ramus pyloricus</li>
+    </ol>
+    </li>
+</ol>
+</li>
+<li>Truncus vagalis posterior
+<ol class="t1">
+    <li>Rami gastrici posteriores
+    <ol class="t2">
+        <li>Nervus posterior curvaturae minoris</li>
+    </ol>
+    </li>
+    <li>Rami coeliaci</li>
+    <li>Rami renales</li>
+</ol>
+</li>
 
 <li class="ta-heading">Pars sacralis divisionis autonomicae</li>
 <li>Nervi splanchnici pelvici</li>
@@ -10585,61 +11090,94 @@ pointer-events: none;
 <li class="ta-heading">Pars visceralis divisionis autonomicae</li>
 
 <li class="ta-heading">Plexus thoracici</li>
-<li>Plexus cardiacus</li>
-<li>Ganglia cardiaca</li>
+<li>Plexus cardiacus
+<ol class="t1">
+    <li>Ganglia cardiaca</li>
+</ol>
+</li>
 <li>Plexus oesophageus</li>
 <li>Plexus pulmonalis</li>
 
 <li class="ta-heading">Plexus abdominales</li>
-<li>Plexus phrenicus</li>
-<li>Ganglia phrenica</li>
+<li>Plexus phrenicus
+<ol class="t1">
+    <li>Ganglia phrenica</li>
+</ol>
+</li>
 <li>Plexus aorticus abdominalis</li>
-<li>Plexus coeliacus</li>
-<li>Plexus hepaticus</li>
-<li>Plexus splenicus</li>
-<li>Plexus gastrici</li>
-<li>Plexus pancreaticus</li>
+<li>Plexus coeliacus
+<ol class="t1">
+    <li>Plexus hepaticus</li>
+    <li>Plexus splenicus</li>
+    <li>Plexus gastrici</li>
+    <li>Plexus pancreaticus</li>
+</ol>
+</li>
 <li>Plexus suprarenalis</li>
-<li>Plexus renalis</li>
-<li>Ganglia renalia</li>
+<li>Plexus renalis
+<ol class="t1">
+    <li>Ganglia renalia</li>
+</ol>
+</li>
 <li>Plexus uretericus</li>
 <li>Plexus mesentericus superior</li>
 <li><i>(f.) </i>Plexus ovaricus</li>
 <li><i>(m.) </i>Plexus testicularis</li>
 <li>Plexus intermesentericus</li>
-<li>Plexus mesentericus inferior</li>
-<li>Plexus rectalis superior</li>
+<li>Plexus mesentericus inferior
+<ol class="t1">
+    <li>Plexus rectalis superior</li>
+</ol>
+</li>
 <li>Plexus hypogastricus superior</li>
 
 <li class="ta-heading">Plexus pelvici</li>
 <li>Ganglia pelvica</li>
 <li>Nervus hypogastricus</li>
-<li>Plexus hypogastricus inferior</li>
-<li>Plexus rectalis medius</li>
-<li>Plexus rectalis inferior</li>
-<li>Nervi anales superiores</li>
-<li>Plexus vesicalis</li>
-<li><i>(m.) </i>Plexus deferentialis</li>
-<li><i>(f.) </i>Plexus uterovaginalis</li>
-<li><i>(f.) </i>Nervi vaginales</li>
-<li><i>(f.) </i>Nervi cavernosi clitoridis</li>
-<li><i>(m.) </i>Plexus prostaticus</li>
-<li><i>(m.) </i>Nervi cavernosi penis</li>
+<li>Plexus hypogastricus inferior
+<ol class="t1">
+    <li>Plexus rectalis medius</li>
+    <li>Plexus rectalis inferior
+    <ol class="t2">
+        <li>Nervi anales superiores</li>
+    </ol>
+    </li>
+    <li>Plexus vesicalis</li>
+    <li><i>(m.) </i>Plexus deferentialis</li>
+    <li><i>(f.) </i>Plexus uterovaginalis
+    <ol class="t2">
+        <li><i>(f.) </i>Nervi vaginales</li>
+        <li><i>(f.) </i>Nervi cavernosi clitoridis</li>
+    </ol>
+    </li>
+    <li><i>(m.) </i>Plexus prostaticus
+    <ol class="t2">
+        <li><i>(m.) </i>Nervi cavernosi penis</li>
+    </ol>
+    </li>
+</ol>
+</li>
 
 <li class="ta-heading">Plexus entericus</li>
 <li>Plexus myentericus</li>
 <li>Plexus submucosus</li>
 </ol>
 
-<h3>Caput XV: Organa sensuum</h3>
+<div class="block-with-line">
+  <hr>
+  <h3 id="caput15"><a href="#">Caput XV: Organa sensuum</a></h3>
+</div>
 
 <ol>
 <li class="ta-heading">Organa sensuum</li>
 
 <li class="ta-heading">Organum olfactorium</li>
-<li>Pars olfactoria tunicae mucosae nasi</li>
-<li>Epithelium olfactorium</li>
-<li>Glandulae olfactoriae</li>
+<li>Pars olfactoria tunicae mucosae nasi
+<ol class="t1">
+    <li>Epithelium olfactorium</li>
+    <li>Glandulae olfactoriae</li>
+</ol>
+</li>
 
 <li class="ta-heading">Oculus</li>
 
@@ -10669,8 +11207,11 @@ pointer-events: none;
 <li class="ta-heading">Iris</li>
 <li>Pupilla</li>
 <li>Margo pupillaris iridis</li>
-<li>Anulus minor iridis</li>
-<li>Plicae iridis</li>
+<li>Anulus minor iridis
+<ol class="t1">
+    <li>Plicae iridis</li>
+</ol>
+</li>
 <li>Anulus major iridis</li>
 <li>Margo ciliaris iridis</li>
 <li>Facies anterior iridis</li>
@@ -10680,56 +11221,95 @@ pointer-events: none;
 <li>(Membrana pupillaris)</li>
 
 <li class="ta-heading">Corpus ciliare</li>
-<li>Corona ciliaris</li>
-<li>Processus ciliares</li>
-<li>Plicae ciliares</li>
+<li>Corona ciliaris
+<ol class="t1">
+    <li>Processus ciliares</li>
+    <li>Plicae ciliares</li>
+</ol>
+</li>
 <li>Orbicularis ciliaris</li>
-<li>Musculus ciliaris</li>
-<li>Fibrae meridionales</li>
-<li>Fibrae radiales</li>
-<li>Fibrae circulares</li>
+<li>Musculus ciliaris
+<ol class="t1">
+    <li>Fibrae meridionales</li>
+    <li>Fibrae radiales</li>
+    <li>Fibrae circulares</li>
+</ol>
+</li>
 
 <li class="ta-heading">Chorioidea</li>
 
 <li class="ta-heading">Tunica interna bulbi oculi</li>
 
 <li class="ta-heading">Retina</li>
-<li>Pars caeca retinae</li>
-<li>Pars iridica retinae</li>
-<li>Pars ciliare retinae</li>
+<li>Pars caeca retinae
+<ol class="t1">
+    <li>Pars iridica retinae</li>
+    <li>Pars ciliare retinae</li>
+</ol>
+</li>
 <li>Ora serrata</li>
-<li>Pars optica retinae</li>
-<li>Stratum pigmentosum retinae opticae</li>
-<li>Stratum nervosum retinae opticae</li>
-<li>Macula lutea</li>
-<li>Fovea centralis</li>
-<li>Foveola</li>
+<li>Pars optica retinae
+<ol class="t1">
+    <li>Stratum pigmentosum retinae opticae</li>
+    <li>Stratum nervosum retinae opticae
+    <ol class="t2">
+        <li>Macula lutea
+        <ol class="t3">
+            <li>Fovea centralis
+            <ol class="t4">
+                <li>Foveola</li>
+            </ol>
+            </li>
+        </ol>
+        </li>
+    </ol>
+    </li>
+</ol>
+</li>
 
 <li class="ta-heading">Pars intraocularis nervi optici</li>
-<li>Discus nervi optici</li>
-<li>Excavatio disci nervi optici</li>
+<li>Discus nervi optici
+<ol class="t1">
+    <li>Excavatio disci nervi optici</li>
+</ol>
+</li>
 
 <li class="ta-heading">Segmentum anterius bulbi oculi</li>
 <li>Humor aquosus</li>
-<li>Camera anterior bulbi oculi</li>
-<li>Angulus iridocornealis</li>
+<li>Camera anterior bulbi oculi
+<ol class="t1">
+    <li>Angulus iridocornealis</li>
+</ol>
+</li>
 <li>Camera posterior bulbi oculi</li>
-<li>Zonula ciliaris</li>
-<li>Fibrae zonulares</li>
-<li>Spatia zonularia</li>
+<li>Zonula ciliaris
+<ol class="t1">
+    <li>Fibrae zonulares</li>
+    <li>Spatia zonularia</li>
+</ol>
+</li>
 
 <li class="ta-heading">Lens</li>
-<li>Facies anterior lentis</li>
-<li>Polus anterior lentis</li>
-<li>Facies posterior lentis</li>
-<li>Polus posterior lentis</li>
+<li>Facies anterior lentis
+<ol class="t1">
+    <li>Polus anterior lentis</li>
+</ol>
+</li>
+<li>Facies posterior lentis
+<ol class="t1">
+    <li>Polus posterior lentis</li>
+</ol>
+</li>
 <li>Axia lentis</li>
 <li>Aqueator lentis</li>
 <li>Radii lentis</li>
 
 <li class="ta-heading">Segmentum posterius bulbi oculi</li>
-<li>Camera postrema bulbi oculi</li>
-<li>Spatium retrozonulare</li>
+<li>Camera postrema bulbi oculi
+<ol class="t1">
+    <li>Spatium retrozonulare</li>
+</ol>
+</li>
 
 <li class="ta-heading">Corpus vitreum</li>
 <li>Fossa hyaloidea</li>
@@ -10773,21 +11353,36 @@ pointer-events: none;
 <li>Caruncula lacrimalis</li>
 
 <li class="ta-heading">Apparatus lacrimalis</li>
-<li>Glandula lacrimalis</li>
-<li>Pars orbitalis glandulae lacrimalis</li>
-<li>Pars palpebralis glandulae lacrimalis</li>
-<li>Ductuli excretorii glandulae lacrimalis</li>
+<li>Glandula lacrimalis
+<ol class="t1">
+    <li>Pars orbitalis glandulae lacrimalis</li>
+    <li>Pars palpebralis glandulae lacrimalis</li>
+    <li>Ductuli excretorii glandulae lacrimalis</li>
+</ol>
+</li>
 <li>(Glandulae lacrimales accessoriae)</li>
 <li>Rivus lacrimalis</li>
 <li>Lacus lacrimalis</li>
-<li>Papilla lacrimalis</li>
-<li>Punctum lacrimale</li>
-<li>Canaliculus lacrimalis</li>
-<li>Ampulla canaliculi lacrimalis</li>
-<li>Saccus lacrimalis</li>
-<li>Fornix sacci lacrimalis</li>
-<li>Ductus nasolacrimalis</li>
-<li>Plica lacrimalis</li>
+<li>Papilla lacrimalis
+<ol class="t1">
+    <li>Punctum lacrimale</li>
+</ol>
+</li>
+<li>Canaliculus lacrimalis
+<ol class="t1">
+    <li>Ampulla canaliculi lacrimalis</li>
+</ol>
+</li>
+<li>Saccus lacrimalis
+<ol class="t1">
+    <li>Fornix sacci lacrimalis</li>
+</ol>
+</li>
+<li>Ductus nasolacrimalis
+<ol class="t1">
+    <li>Plica lacrimalis</li>
+</ol>
+</li>
 
 <li class="ta-heading">Auris</li>
 
@@ -10813,51 +11408,84 @@ pointer-events: none;
 <li class="ta-heading">Auris media</li>
 
 <li class="ta-heading">Cavitas tympani</li>
-<li>Recessus epitympanicus</li>
-<li>Pars cupularis recessus epitympanici</li>
-<li>Cavitas tympani propria</li>
-<li>Mesotympanum</li>
-<li>Hypotympanum</li>
-<li>Recessus membranae tympanicae</li>
-<li>Recessus anterior membranae tympanicae</li>
-<li>Recessus superior membranae tympanicae</li>
-<li>Recessus posterior membranae tympanicae</li>
+<li>Recessus epitympanicus
+<ol class="t1">
+    <li>Pars cupularis recessus epitympanici</li>
+</ol>
+</li>
+<li>Cavitas tympani propria
+<ol class="t1">
+    <li>Mesotympanum</li>
+    <li>Hypotympanum</li>
+</ol>
+</li>
+<li>Recessus membranae tympanicae
+<ol class="t1">
+    <li>Recessus anterior membranae tympanicae</li>
+    <li>Recessus superior membranae tympanicae</li>
+    <li>Recessus posterior membranae tympanicae</li>
+</ol>
+</li>
 
 <li class="ta-heading">Parietes cavitatis tympani</li>
 <li>Tunica mucosa cavitatis tympani</li>
 <li>Paries tegmentalis cavitatis tympani</li>
-<li>Paries jugularis cavitatis tympani</li>
-<li>Prominentia styloidea</li>
-<li>Cellulae tympanicae</li>
-<li>Paries caroticus cavitatis tympani</li>
-<li>Ostium tympanicum tubae auditivae</li>
-<li>Paries labyrinthicus cavitatis tympani</li>
-<li>Fenestra vestibuli</li>
-<li>Fossula fenestrae vestibuli</li>
-<li>Promontorium tympanici</li>
-<li>Sulcus promontorii</li>
-<li>Subiculum promontorii</li>
-<li>Ponticulus promontorii</li>
-<li>Sinus tympani</li>
-<li>Fenestra cochleae</li>
-<li>Membrana tympanica secundaria</li>
-<li>Fossula fenestrae cochleae</li>
-<li>Crista fenestrae cochleae</li>
-<li>Processus cochleariformis</li>
-<li>Paries mastoideus cavitatis tympani</li>
-<li>Aditus antri mastoidei</li>
-<li>Prominentia canalis semicircularis lateralis</li>
-<li>Prominentia canalis facialis</li>
-<li>Eminentia pyramidalis</li>
-<li>Fossa incudis</li>
-<li>Sinus posterior</li>
-<li>Apertura tympanica canaliculi tympanici posterioris</li>
-<li>Paries membranaceus cavitatis tympani</li>
-<li>Plica mallearis posterior</li>
-<li>Plica mallearis anterior</li>
-<li>Plica chordae tympani</li>
-<li>Plica incudalis</li>
-<li>Plica stapedialis</li>
+<li>Paries jugularis cavitatis tympani
+<ol class="t1">
+    <li>Prominentia styloidea</li>
+    <li>Cellulae tympanicae</li>
+</ol>
+</li>
+<li>Paries caroticus cavitatis tympani
+<ol class="t1">
+    <li>Ostium tympanicum tubae auditivae</li>
+</ol>
+</li>
+<li>Paries labyrinthicus cavitatis tympani
+<ol class="t1">
+    <li>Fenestra vestibuli</li>
+    <li>Fossula fenestrae vestibuli</li>
+    <li>Promontorium tympanici
+    <ol class="t2">
+        <li>Sulcus promontorii</li>
+        <li>Subiculum promontorii</li>
+        <li>Ponticulus promontorii</li>
+    </ol>
+    </li>
+    <li>Sinus tympani</li>
+    <li>Fenestra cochleae
+    <ol class="t2">
+        <li>Membrana tympanica secundaria</li>
+    </ol>
+    </li>
+    <li>Fossula fenestrae cochleae</li>
+    <li>Crista fenestrae cochleae</li>
+    <li>Processus cochleariformis</li>
+</ol>
+</li>
+<li>Paries mastoideus cavitatis tympani
+<ol class="t1">
+    <li>Aditus antri mastoidei
+    <ol class="t2">
+        <li>Prominentia canalis semicircularis lateralis</li>
+        <li>Prominentia canalis facialis</li>
+    </ol>
+    </li>
+    <li>Eminentia pyramidalis</li>
+    <li>Fossa incudis</li>
+    <li>Sinus posterior</li>
+    <li>Apertura tympanica canaliculi tympanici posterioris</li>
+</ol>
+</li>
+<li>Paries membranaceus cavitatis tympani
+<ol class="t1">
+    <li>Plica mallearis posterior</li>
+    <li>Plica mallearis anterior</li>
+    <li>Plica chordae tympani</li>
+    <li>Plica incudalis</li>
+    <li>Plica stapedialis</li>
+</ol>
+</li>
 
 <li class="ta-heading">Ossicula auditus</li>
 
@@ -10866,48 +11494,81 @@ pointer-events: none;
 <li class="ta-heading">Musculi ossiculorum auditus</li>
 
 <li class="ta-heading">Tuba auditiva</li>
-<li>Pars ossea tubae auditivae</li>
-<li>Isthmus tubae auditivae</li>
-<li>Cellulae pneumaticae tubae auditivae</li>
-<li>Pars cartilaginea tubae auditivae</li>
-<li>Cartilago tubae auditivae</li>
-<li>Lamina membranacea tubae auditivae</li>
-<li>Tunica mucosa tubae auditivae</li>
-<li>Glandulae tubariae</li>
+<li>Pars ossea tubae auditivae
+<ol class="t1">
+    <li>Isthmus tubae auditivae</li>
+    <li>Cellulae pneumaticae tubae auditivae</li>
+</ol>
+</li>
+<li>Pars cartilaginea tubae auditivae
+<ol class="t1">
+    <li>Cartilago tubae auditivae</li>
+    <li>Lamina membranacea tubae auditivae</li>
+</ol>
+</li>
+<li>Tunica mucosa tubae auditivae
+<ol class="t1">
+    <li>Glandulae tubariae</li>
+</ol>
+</li>
 
 <li class="ta-heading">Auris interna</li>
 
 <li class="ta-heading">Labyrinthus osseus</li>
-<li>Spatium perilymphaticum</li>
-<li>Perilympha</li>
-<li>Ductus perilymphatici</li>
-<li>Aquaeductus vestibuli</li>
-<li>Canaliculus cochleae</li>
+<li>Spatium perilymphaticum
+<ol class="t1">
+    <li>Perilympha</li>
+    <li>Ductus perilymphatici
+    <ol class="t2">
+        <li>Aquaeductus vestibuli</li>
+        <li>Canaliculus cochleae</li>
+    </ol>
+    </li>
+</ol>
+</li>
 
 <li class="ta-heading">Vestibulum</li>
-<li>Recessus ellipticus</li>
-<li>Apertura interna canaliculi vestibuli</li>
+<li>Recessus ellipticus
+<ol class="t1">
+    <li>Apertura interna canaliculi vestibuli</li>
+</ol>
+</li>
 <li>Recessus sphaericus</li>
 <li>Recessus cochlearis</li>
 
 <li class="ta-heading">Parietes vestibuli</li>
 <li>Crista vestibuli</li>
 <li>Pyramis vestibuli</li>
-<li>Maculae cribrosae</li>
-<li>Macula cribrosa superior</li>
-<li>Macula cribrosa media</li>
-<li>Macula cribrosa inferior</li>
+<li>Maculae cribrosae
+<ol class="t1">
+    <li>Macula cribrosa superior</li>
+    <li>Macula cribrosa media</li>
+    <li>Macula cribrosa inferior</li>
+</ol>
+</li>
 
 <li class="ta-heading">Canales semicirculares</li>
-<li>Canalis semicircularis anterior</li>
-<li>Ampulla ossea anterior</li>
-<li>Canalis semicircularis posterior</li>
-<li>Ampulla ossea posterior</li>
-<li>Crus osseum commune</li>
-<li>Crura ossea ampullaria</li>
-<li>Canalis semicircularis lateralis</li>
-<li>Ampulla ossea lateralis</li>
-<li>Crus osseum simplex</li>
+<li>Canalis semicircularis anterior
+<ol class="t1">
+    <li>Ampulla ossea anterior</li>
+</ol>
+</li>
+<li>Canalis semicircularis posterior
+<ol class="t1">
+    <li>Ampulla ossea posterior</li>
+</ol>
+</li>
+<li>Crus osseum commune
+<ol class="t1">
+    <li>Crura ossea ampullaria</li>
+</ol>
+</li>
+<li>Canalis semicircularis lateralis
+<ol class="t1">
+    <li>Ampulla ossea lateralis</li>
+    <li>Crus osseum simplex</li>
+</ol>
+</li>
 
 <li class="ta-heading">Cochlea</li>
 <li>Cupula cochleae</li>
@@ -10919,73 +11580,133 @@ pointer-events: none;
 <li>Apertura interna canaliculi cochleae</li>
 
 <li class="ta-heading">Parietes cochleae</li>
-<li>Lamina spiralis ossea</li>
-<li>Lamella vestibularis</li>
-<li>Lamella tympanica</li>
-<li>Foramina nervosa</li>
-<li>Hamulus laminae spiralis</li>
+<li>Lamina spiralis ossea
+<ol class="t1">
+    <li>Lamella vestibularis</li>
+    <li>Lamella tympanica
+    <ol class="t2">
+        <li>Foramina nervosa</li>
+    </ol>
+    </li>
+    <li>Hamulus laminae spiralis</li>
+</ol>
+</li>
 <li>Lamina spiralis secundaria</li>
 <li>Septum cochleae</li>
-<li>Modiolus cochleae</li>
-<li>Basis modioli</li>
-<li>Lamina modioli</li>
-<li>Canalis spiralis secundaria</li>
-<li>Canales longitudinales modioli</li>
+<li>Modiolus cochleae
+<ol class="t1">
+    <li>Basis modioli</li>
+    <li>Lamina modioli</li>
+    <li>Canalis spiralis secundaria</li>
+    <li>Canales longitudinales modioli</li>
+</ol>
+</li>
 
 <li class="ta-heading">Meatus acusticus internus</li>
-<li>Fundus meatus acustici interni</li>
-<li>Crista transversa</li>
-<li>Area nervi facialis</li>
-<li>Crista verticalis</li>
-<li>Area vestibularis superior</li>
-<li>Area vestibularis inferior</li>
-<li>Foramen singulare</li>
-<li>Area cochlearis</li>
-<li>Tractus spiralis foraminosus</li>
+<li>Fundus meatus acustici interni
+<ol class="t1">
+    <li>Crista transversa</li>
+    <li>Area nervi facialis</li>
+    <li>Crista verticalis</li>
+    <li>Area vestibularis superior</li>
+    <li>Area vestibularis inferior
+    <ol class="t2">
+        <li>Foramen singulare</li>
+    </ol>
+    </li>
+    <li>Area cochlearis
+    <ol class="t2">
+        <li>Tractus spiralis foraminosus</li>
+    </ol>
+    </li>
+</ol>
+</li>
 
 <li class="ta-heading">Labyrinthus membranaceus</li>
-<li>Spatium endolymphaticum</li>
-<li>Endolympha</li>
+<li>Spatium endolymphaticum
+<ol class="t1">
+    <li>Endolympha</li>
+</ol>
+</li>
 
 <li class="ta-heading">Labyrinthus vestibularis</li>
-<li>Utriculus</li>
-<li>Macula utricularis</li>
-<li>Sacculus</li>
-<li>Macula saccularis</li>
-<li>Ductus utriculosaccularis</li>
-<li>Ductus utricularis</li>
-<li>Ductus saccularis</li>
+<li>Utriculus
+<ol class="t1">
+    <li>Macula utricularis</li>
+</ol>
+</li>
+<li>Sacculus
+<ol class="t1">
+    <li>Macula saccularis</li>
+</ol>
+</li>
+<li>Ductus utriculosaccularis
+<ol class="t1">
+    <li>Ductus utricularis</li>
+    <li>Ductus saccularis</li>
+</ol>
+</li>
 <li>Ductus endolymphaticus</li>
 <li>Saccus endolymphaticus</li>
 <li>Ductus reuniens</li>
-<li>Ductus semicirculares</li>
-<li>Ductus semicircularis anterior</li>
-<li>Ampulla membranacea anterior</li>
-<li>Crista ampullaris anterior</li>
-<li>Ductus semicircularis posterior</li>
-<li>Ampulla membranacea posterior</li>
-<li>Crista ampullaris posterior</li>
-<li>Crus membranaceum commune</li>
-<li>Crura membranacea ampullaria</li>
-<li>Ductus semicircularis lateralis</li>
-<li>Ampulla membranacea lateralis</li>
-<li>Crista ampullaris lateralis</li>
-<li>Crus membranaceum simplex</li>
+<li>Ductus semicirculares
+<ol class="t1">
+    <li>Ductus semicircularis anterior
+    <ol class="t1">
+        <li>Ampulla membranacea anterior
+        <ol class="t2">
+            <li>Crista ampullaris anterior</li>
+        </ol>
+        </li>
+    </ol>
+    </li>
+    <li>Ductus semicircularis posterior
+    <ol class="t1">
+        <li>Ampulla membranacea posterior
+        <ol class="t2">
+            <li>Crista ampullaris posterior</li>
+        </ol>
+        </li>
+    </ol>
+    </li>
+    <li>Crus membranaceum commune
+    <ol class="t2">
+        <li>Crura membranacea ampullaria</li>
+    </ol>
+    </li>
+    <li>Ductus semicircularis lateralis
+    <ol class="t2">
+        <li>Ampulla membranacea lateralis
+        <ol class="t3">
+            <li>Crista ampullaris lateralis</li>
+        </ol>
+        </li>
+        <li>Crus membranaceum simplex</li>
+    </ol>
+    </li>
+</ol>
+</li>
 
 <li class="ta-heading">Ductus cochlearis</li>
 <li>Scala media</li>
 <li>Caecum vestibulare</li>
 <li>Caecum cupulare</li>
 <li>Membrana vestibularis</li>
-<li>Paries externus ductus cochlearis</li>
-<li>Stria vascularis</li>
-<li>Prominentia spiralis</li>
-<li>Ligamentum spirale cochleae</li>
-<li>Membrana spiralis</li>
-<li>Lamina basilaris</li>
-<li>Limbus spiralis</li>
-<li>Membrana tectoria</li>
-<li>Organum spirale</li>
+<li>Paries externus ductus cochlearis
+<ol class="t1">
+    <li>Stria vascularis</li>
+    <li>Prominentia spiralis</li>
+    <li>Ligamentum spirale cochleae</li>
+</ol>
+</li>
+<li>Membrana spiralis
+<ol class="t1">
+    <li>Lamina basilaris</li>
+    <li>Limbus spiralis</li>
+    <li>Membrana tectoria</li>
+    <li>Organum spirale</li>
+</ol>
+</li>
 
 <li class="ta-heading">Organum gustatorium</li>
 <li>Calyculus gustatorius</li>
@@ -10993,7 +11714,10 @@ pointer-events: none;
 <li>Glandula gustatorius</li>
 </ol>
 
-<h3>Caput XVI: Integumentum commune</h3>
+<div class="block-with-line">
+  <hr>
+  <h3 id="caput16"><a href="#">Caput XVI: Integumentum commune</a></h3>
+</div>
 
 <ol>
 <li class="ta-heading">Integumentum commune</li>
@@ -11007,10 +11731,16 @@ pointer-events: none;
 <li class="ta-heading">Epidermis</li>
 
 <li class="ta-heading">Dermis</li>
-<li>Stratum papillare</li>
-<li>Papillae</li>
-<li>Stratum reticulare</li>
-<li>Arrector pili</li>
+<li>Stratum papillare
+<ol class="t1">
+    <li>Papillae</li>
+</ol>
+</li>
+<li>Stratum reticulare
+<ol class="t1">
+    <li>Arrector pili</li>
+</ol>
+</li>
 
 <li class="ta-heading">Adnexae cutis</li>
 
@@ -11028,11 +11758,14 @@ pointer-events: none;
 <li>Folliculus pili</li>
 
 <li class="ta-heading">Unguis</li>
-<li>Lamina unguis</li>
-<li>Lunula unguis</li>
-<li>Margo occultus unguis</li>
-<li>Margo lateralis unguis</li>
-<li>Margo liber unguis</li>
+<li>Lamina unguis
+<ol class="t1">
+    <li>Lunula unguis</li>
+    <li>Margo occultus unguis</li>
+    <li>Margo lateralis unguis</li>
+    <li>Margo liber unguis</li>
+</ol>
+</li>
 <li>Perionyx</li>
 <li>Eponychium</li>
 <li>Hyponychium</li>
@@ -11042,16 +11775,22 @@ pointer-events: none;
 <li>Matrix unguis</li>
 
 <li class="ta-heading">Glandulae cutis</li>
-<li>Glandulae sudoriferae</li>
-<li>Glandula sudorifera merocrina</li>
-<li>Glandula sudorifera apocrina</li>
+<li>Glandulae sudoriferae
+<ol class="t1">
+    <li>Glandula sudorifera merocrina</li>
+    <li>Glandula sudorifera apocrina</li>
+</ol>
+</li>
 <li>Glandula sebacea</li>
 
 <li class="ta-heading">Tela subcutanea</li>
-<li>Panniculus adiposus</li>
-<li>Retinacula cutis</li>
-<li>Stratum musculosum panniculi adiposi</li>
-<li>Stratum fibrosum panniculi adiposi</li>
+<li>Panniculus adiposus
+<ol class="t1">
+    <li>Retinacula cutis</li>
+    <li>Stratum musculosum panniculi adiposi</li>
+    <li>Stratum fibrosum panniculi adiposi</li>
+</ol>
+</li>
 <li>Stratum membranosum telae subcutanei</li>
 <li>Textus connectivus laxus telae subcutanei</li>
 <li>Retinaculum caudale</li>
@@ -11065,17 +11804,29 @@ pointer-events: none;
 <li>Spatium subcutaneum perineu</li>
 
 <li class="ta-heading">Mamma</li>
-<li>Corpus mammae</li>
-<li>Glandula mammaria</li>
-<li>Processus axillaris</li>
-<li>Lobi glandulae mammariae</li>
-<li>Lobuli glandulae mammariae</li>
-<li>Ductus lactiferi</li>
-<li>Sinus lactiferi</li>
+<li>Corpus mammae
+<ol class="t1">
+    <li>Glandula mammaria
+    <ol class="t2">
+        <li>Processus axillaris</li>
+        <li>Lobi glandulae mammariae
+        <ol class="t3">
+            <li>Lobuli glandulae mammariae</li>
+        </ol>
+        </li>
+        <li>Ductus lactiferi</li>
+        <li>Sinus lactiferi</li>
+    </ol>
+    </li>
+</ol>
+</li>
 <li>Papilla mammaria</li>
-<li>Areola mammae</li>
-<li>Glandulae areolares</li>
-<li>Tubercula areolae</li>
+<li>Areola mammae
+<ol class="t1">
+    <li>Glandulae areolares</li>
+    <li>Tubercula areolae</li>
+</ol>
+</li>
 <li>Ligamenta suspensoria mammaria</li>
 <li>Sulcus intermammarius</li>
 <li>(Papilla mammaria accessoria)</li>
