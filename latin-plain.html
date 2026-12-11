@@ -114,6 +114,49 @@ html {
         user-select: none;
         pointer-events: none;
       }
+
+      .h-1 {
+        font-size: 1.2em;
+        font-weight: bold;
+      }
+
+      .h-2 {
+        font-size: 1.1em;
+        font-weight: bold;
+      }
+
+      .h-3 {
+        font-size: 1.1em;
+        font-weight: bold;
+        text-transform: uppercase;
+      }
+
+      .h-4 {
+        font-size: 1.1em;
+        font-weight: bold;
+      }
+
+      .h-5 {
+        font-size: 1em;
+        font-weight: bold;
+        text-transform: uppercase;
+      }
+
+      .h-6 {
+        font-size: 1em;
+        font-weight: bold;
+      }
+
+      .h-7 {
+        font-size: 1em;
+        font-weight: bold;
+        font-style: italic;
+      }
+
+      .h-8 {
+        font-size: 1em;
+        font-style: italic;
+      }
     </style>
   </head>
 
@@ -163,6 +206,20 @@ html {
     </div>
 
     <h3 id="caput1"><a href="#">Caput I. Anatomia generalis</a></h3>
+
+    <ol>
+      <li class="h-1">Most important term Heading 1
+      <li class="h-2">Heading 2
+      <li class="h-3">Heading 3
+      <li class="h-4">Heading 4
+      <li class="h-5">Heading 5
+      <li class="h-6">Heading 6
+      <li class="h-7">Least important heading 7
+      <li class="h-8">Non-term heading
+      <li>Term
+      <li>Term
+      <li>Term
+    </ol>
 
     <ol start="1">
       <li class="ta-heading">Termini generales</li>
@@ -1784,7 +1841,7 @@ html {
         <ol class="t1">
           <li>Pediculus arcus vertebrae</li>
           <li>Lamina arcus vertebrae
-            <ol class="t1">
+            <ol class="t2">
               <li>Pars interarticularis arcus vertebrae</li>
             </ol>
           </li>
@@ -3470,7 +3527,7 @@ html {
       <li>Musculus orbicularis oculi
         <ol class="t1">
           <li>Pars palpebralis musculi orbicularis oculi
-            <ol class="t1">
+            <ol class="t2">
               <li>Fasciculus ciliaris musculi orbicularis oculi</li>
               <li>Pars palpebralis profunda musculi orbitalis oculi</li>
             </ol>
@@ -3761,7 +3818,7 @@ html {
       <li>Musculi iliocostales
         <ol class="t1">
           <li>Musculus iliocostalis lumborum
-            <ol class="t1">
+            <ol class="t2">
               <li>Pars lumbalis musculi iliocostalis lumborum</li>
               <li>Pars thoracica musculi iliocostalis lumborum</li>
             </ol>
@@ -3772,7 +3829,7 @@ html {
       <li>Musculi longissimi
         <ol class="t1">
           <li>Musculus longissimus thoracis
-            <ol class="t1">
+            <ol class="t2">
               <li>Pars lumbalis musculi longissimi thiracis</li>
             </ol>
           </li>
@@ -3815,7 +3872,7 @@ html {
         <ol class="t1">
           <li>(Rotatores lumborum)</li>
           <li>Rotatores thoraci
-            <ol class="t1">
+            <ol class="t2">
               <li>Rotatores longi</li>
               <li>Rotatores breves</li>
             </ol>
@@ -4497,16 +4554,16 @@ html {
         </ol>
       </li>
       <li>Trigonum femorale</li>
-      <li>Hiatus saphenus</li>
-      <ol class="t1">
-        <li>Margo falciformis hiatus sapheni
-          <ol class="t1">
-            <li>Cornu superius marginis falciformis</li>
-            <li>Cornu inferius marginis falciformis</li>
-          </ol>
-        </li>
-        <li>Fascia cribrosa</li>
-      </ol>
+      <li>Hiatus saphenus
+        <ol class="t1">
+          <li>Margo falciformis hiatus sapheni
+            <ol class="t2">
+              <li>Cornu superius marginis falciformis</li>
+              <li>Cornu inferius marginis falciformis</li>
+            </ol>
+          </li>
+          <li>Fascia cribrosa</li>
+        </ol>
       </li>
       <li>Fascia poplitea</li>
       <li>Fascia cruris</li>
@@ -5139,15 +5196,15 @@ html {
       <li class="ta-heading">Ductus biliaris</li>
       <li>Pars supraduodentalis ductus biliaris</li>
       <li>Pars retroduodenalis ductus biliaris</li>
-      <li>Pars pancreatica ductus biliaris</li>
-      <ol class="t1">
-        <li>Sphincter ductus biliaris
-          <ol class="t2">
-            <li>Sphincter superior ductus biliaris</li>
-            <li>Sphincter inferior ductus biliaris</li>
-          </ol>
-        </li>
-      </ol>
+      <li>Pars pancreatica ductus biliaris
+        <ol class="t1">
+          <li>Sphincter ductus biliaris
+            <ol class="t2">
+              <li>Sphincter superior ductus biliaris</li>
+              <li>Sphincter inferior ductus biliaris</li>
+            </ol>
+          </li>
+        </ol>
       </li>
       <li>Pars intramuralis ductus biliaris
         <ol class="t1">
@@ -5926,7 +5983,7 @@ html {
         </ol>
       </li>
       <li>Bulbus vestibuli
-        <ol class="t2">
+        <ol class="t1">
           <li>Commissura bulborum vestibuli</li>
         </ol>
       </li>
@@ -6668,7 +6725,7 @@ html {
       <li>Pars levis atrii sinistri
         <ol class="t1">
           <li>Sinus venarum pulmonalium
-            <ol class="t1">
+            <ol class="t2">
               <li>Ostia venarum pulmonalium</li>
             </ol>
           </li>
@@ -7061,12 +7118,12 @@ html {
         </ol>
       </li>
       <li>Rami ureterici arteriae renalis
-      <li>Arteriae intrarenales</li>
-      <ol class="t1">
-        <li>Arteria interlobaris renis</li>
-        <li>Arteria arcuata renis</li>
-        <li>Arteria interlobularis renis</li>
-      </ol>
+      <li>Arteriae intrarenales
+        <ol class="t1">
+          <li>Arteria interlobaris renis</li>
+          <li>Arteria arcuata renis</li>
+          <li>Arteria interlobularis renis</li>
+        </ol>
       </li>
 
       <li class="ta-heading">(Arteria renalis accessoria)</li>
@@ -7749,11 +7806,11 @@ html {
       <li>Ramus carpeus dorsalis arteriae ulnaris</li>
       <li>Ramus carpeus palmaris arteriae ulnaris</li>
       <li>Ramus palmarisi profundus arteriae ulnaris</li>
-      <li>Arcus palmaris superficialis</li>
-      <ol class="t1">
-        <li>Arteriae digitales palmares communes</li>
-        <li>Arteriae digitales palmares propriae</li>
-      </ol>
+      <li>Arcus palmaris superficialis
+        <ol class="t1">
+          <li>Arteriae digitales palmares communes</li>
+          <li>Arteriae digitales palmares propriae</li>
+        </ol>
       </li>
 
       <li class="ta-heading">Arteria femoralis</li>
@@ -7775,14 +7832,14 @@ html {
       </li>
 
       <li class="ta-heading">Arteria profunda femoris</li>
-      <li>Arteria circumflexa medialis femoris</li>
-      <ol class="t1">
-        <li>Ramus superficialis arteriae circumflexae profundus</li>
-        <li>Ramus profunda arteriae circumflexae profundus</li>
-        <li>Ramus acetabularis arteriae circumflexae profundus</li>
-        <li>Ramus ascendens arteriae circumflexae profundus</li>
-        <li>Ramus descendens arteriae circumflexae profundus</li>
-      </ol>
+      <li>Arteria circumflexa medialis femoris
+        <ol class="t1">
+          <li>Ramus superficialis arteriae circumflexae profundus</li>
+          <li>Ramus profunda arteriae circumflexae profundus</li>
+          <li>Ramus acetabularis arteriae circumflexae profundus</li>
+          <li>Ramus ascendens arteriae circumflexae profundus</li>
+          <li>Ramus descendens arteriae circumflexae profundus</li>
+        </ol>
       </li>
       <li>Arteria circumflexa lateralis femoris
         <ol class="t1">
@@ -8505,7 +8562,7 @@ html {
             </ol>
           </li>
           <li>Pars umbilicalis rami sinistri venae portae hepatis
-            <ol class="t3">
+            <ol class="t2">
               <li>Ligamentum venosum</li>
               <li>Rami sinistri laterales venae portae hepatis</li>
               <li>Ven umbilicalis</li>
@@ -11653,18 +11710,18 @@ html {
       <li>Ductus semicirculares
         <ol class="t1">
           <li>Ductus semicircularis anterior
-            <ol class="t1">
+            <ol class="t2">
               <li>Ampulla membranacea anterior
-                <ol class="t2">
+                <ol class="t3">
                   <li>Crista ampullaris anterior</li>
                 </ol>
               </li>
             </ol>
           </li>
           <li>Ductus semicircularis posterior
-            <ol class="t1">
+            <ol class="t2">
               <li>Ampulla membranacea posterior
-                <ol class="t2">
+                <ol class="t3">
                   <li>Crista ampullaris posterior</li>
                 </ol>
               </li>
